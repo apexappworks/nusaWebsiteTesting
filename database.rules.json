@@ -1,0 +1,80 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+
+    "bikes": {
+      ".read": true,
+      ".write": false
+    },
+
+    "providers": {
+      ".read": true,
+      ".write": false,
+      "$providerId": {
+        "requests": {
+          "$bookingId": {
+            ".read": "auth != null",
+            ".write": "auth != null"
+          }
+        }
+      }
+    },
+
+    "areas": {
+      ".read": true,
+      ".write": false
+    },
+
+    "catalog": {
+      ".read": true,
+      ".write": false,
+      "bikeBookings": {
+        ".read": "auth != null",
+        "$bikeId": {
+          "$bookingId": {
+            ".write": "auth != null"
+          }
+        }
+      }
+    },
+
+    "bookings": {
+      "$bookingId": {
+        ".read": "auth != null && (data.child('userId').val() === auth.uid || !data.exists())",
+        ".write": "auth != null && (!data.exists() || data.child('userId').val() === auth.uid)",
+        ".validate": "newData.hasChildren(['bookingId','userId','bikeId','providerId','pickUpDate','returnDate','days','pricePerDay','total','currency','status','createdAt'])",
+        "status": {
+          ".validate": "newData.val() === 'PENDING' || newData.val() === 'CONFIRMED' || newData.val() === 'CANCELLED'"
+        },
+        "cancelledAt": {
+          ".validate": "newData.isNumber() || !newData.exists()"
+        },
+        "cancelledBy": {
+          ".validate": "newData.val() === 'user' || newData.val() === 'provider' || !newData.exists()"
+        }
+      }
+    },
+
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid",
+        
+        "bookings": {
+          "$bookingId": {
+            ".write": "auth != null && auth.uid === $uid",
+            ".read": "auth != null && auth.uid === $uid",
+            ".validate": "newData.isBoolean()"
+          }
+        },
+        
+        "draftBooking": {
+          ".read": "auth != null && auth.uid === $uid",
+          ".write": "auth != null && auth.uid === $uid",
+          ".validate": "newData.hasChildren(['bikeId', 'pickUpDate', 'returnDate', 'createdAt', 'currency'])"
+        }
+      }
+    }
+  }
+}

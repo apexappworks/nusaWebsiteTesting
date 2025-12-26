@@ -1,0 +1,1220 @@
+{
+  "navbar": {
+    "explore": "Explorar",
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "login": "Iniciar sesión",
+    "register": "Registrarse",
+    "profile": "Perfil",
+    "myBookings": "Mis Reservas",
+    "providerDashboard": "Panel de Proveedor",
+    "becomeProvider": "Convertirse en Proveedor",
+    "logout": "Cerrar sesión",
+    "signedIn": "Sesión iniciada"
+  },
+  "hero": {
+    "title": "Busca. Reserva. Conduce en Lombok.",
+    "subtitle": "Descubre la libertad de explorar Lombok en dos ruedas. Proveedores confiables, precios competitivos y reservas sin problemas.",
+    "cta": "Explorar Motos"
+  },
+  "search": {
+    "area": "Área",
+    "areaPlaceholder": "Kuta, Senggigi, Mataram...",
+    "pickupDate": "Fecha de recogida",
+    "returnDate": "Fecha de devolución",
+    "bikeType": "Tipo de moto",
+    "allTypes": "Todos los tipos",
+    "searchButton": "Buscar motos"
+  },
+  "steps": {
+    "search": "Buscar",
+    "searchDesc": "Encuentra tu moto perfecta",
+    "book": "Reservar",
+    "bookDesc": "Asegura tu reserva",
+    "ride": "Conducir",
+    "rideDesc": "Explora Lombok libremente"
+  },
+  "bikeTypes": {
+    "scooter": "Scooter",
+    "moped": "Ciclomotor",
+    "sports": "Deportiva",
+    "touring": "Turismo",
+    "standard": "Estándar"
+  },
+  "filters": {
+    "title": "Filtros",
+    "type": "Tipo de Moto",
+    "priceRange": "Rango de Precio",
+    "minPrice": "Precio Mínimo",
+    "maxPrice": "Precio Máximo",
+    "area": "Área",
+    "rating": "Solo 4+ Estrellas",
+    "clear": "Limpiar Todo",
+    "apply": "Aplicar"
+  },
+  "sort": {
+    "label": "Ordenar por",
+    "relevance": "Relevancia",
+    "priceAsc": "Precio: Menor a Mayor",
+    "priceDesc": "Precio: Mayor a Menor",
+    "ratingDesc": "Calificación: Mayor a Menor"
+  },
+  "becomeProvider": {
+    "title": "Convertirse en Proveedor",
+    "subtitle": "Únete a nuestra plataforma y comienza a ganar alquilando tus motocicletas",
+    "checkingStatus": "Verificando estado de la aplicación...",
+    "benefits": {
+      "earn": "Gana 85%",
+      "earnDesc": "Mantén el 85% de cada reserva",
+      "management": "Gestión Fácil",
+      "managementDesc": "Rastrea reservas y ganancias",
+      "grow": "Haz Crecer Tu Negocio",
+      "growDesc": "Alcanza más clientes"
+    },
+    "form": {
+      "title": "Formulario de Solicitud",
+      "businessInfo": "Información del Negocio",
+      "additionalInfo": "Información Adicional",
+      "businessName": "Nombre del Negocio",
+      "businessNamePlaceholder": "ej., Alquiler de Motos Lombok",
+      "businessAddress": "Dirección del Negocio",
+      "businessAddressPlaceholder": "Dirección completa del negocio",
+      "city": "Ciudad",
+      "cityPlaceholder": "ej., Mataram",
+      "phoneNumber": "Número de Teléfono",
+      "phonePlaceholder": "+62 xxx xxxx xxxx",
+      "taxId": "ID Fiscal / Registro de Negocio (Opcional)",
+      "taxIdPlaceholder": "Si aplica",
+      "bio": "Biografía / Acerca de Tu Negocio * (mín. 50 caracteres)",
+      "bioPlaceholder": "Cuéntanos sobre tu negocio, tu experiencia y por qué quieres convertirte en proveedor...",
+      "yearsExperience": "Años de Experiencia (Opcional)",
+      "numberOfBikes": "Número de Motos (Opcional)",
+      "acceptTerms": "Acepto el",
+      "supplierAgreement": "Acuerdo de Proveedor",
+      "termsDescription": "Al enviar esta solicitud, aceptas nuestros términos de proveedor, estructura de comisión (15% de tarifa de plataforma), bonos de rendimiento y acuerdo de servicio incluyendo todas las cláusulas de responsabilidad.",
+      "submitButton": "Enviar Solicitud",
+      "reviewNotice": "Revisaremos tu solicitud dentro de 2-3 días hábiles y te notificaremos por correo electrónico."
+    },
+    "status": {
+      "pending": "Solicitud Pendiente",
+      "pendingDesc": "Tu solicitud está siendo revisada. Te notificaremos dentro de 2-3 días hábiles.",
+      "approved": "¡Solicitud Aprobada!",
+      "approvedDesc": "¡Felicitaciones! Ahora eres un proveedor. Comienza a agregar tus motos.",
+      "rejected": "Solicitud Rechazada",
+      "rejectedDesc": "Desafortunadamente, tu solicitud no fue aprobada en este momento.",
+      "underReview": "En Revisión",
+      "underReviewDesc": "Un administrador está revisando actualmente tu solicitud.",
+      "detailsTitle": "Detalles de la Solicitud",
+      "businessName": "Nombre del Negocio:",
+      "city": "Ciudad:",
+      "submitted": "Enviado:",
+      "status": "Estado:",
+      "reason": "Razón:",
+      "goToDashboard": "Ir al Panel de Proveedor",
+      "backToHome": "Volver al Inicio"
+    },
+    "validation": {
+      "businessNameRequired": "El nombre del negocio es requerido",
+      "businessAddressRequired": "La dirección del negocio es requerida",
+      "cityRequired": "La ciudad es requerida",
+      "phoneRequired": "El número de teléfono es requerido",
+      "bioRequired": "La biografía es requerida",
+      "bioMinLength": "La biografía debe tener al menos 50 caracteres",
+      "termsRequired": "Debes aceptar los términos y condiciones"
+    }
+  },
+  "imageUploader": {
+    "dropSingle": "Suelta la imagen aquí o haz clic para subir",
+    "dropMultiple": "Suelta las imágenes aquí o haz clic para subir",
+    "required": "*Requerido",
+    "fileTypes": "PNG, JPG, GIF hasta 10MB",
+    "dragDrop": "Arrastra y suelta o haz clic para explorar",
+    "onlyOneAllowed": "Solo se permite una imagen. Elimina la imagen actual para subir una nueva.",
+    "maxImagesAllowed": "Máximo {maxImages} imágenes permitidas",
+    "uploadFailed": "Error al subir la imagen. Por favor, inténtalo de nuevo.",
+    "uploadFailedGeneric": "Error al subir la imagen",
+    "uploading": "Subiendo...",
+    "uploadedImages": "Imágenes subidas ({current}/{max})",
+    "remove": "Eliminar",
+    "clickToRemove": "Haz clic para eliminar",
+    "selectImagesOnly": "Por favor selecciona solo archivos de imagen"
+  },
+  "account": {
+    "title": "Perfil",
+    "subtitle": "Gestiona la configuración de tu cuenta",
+    "accountInfo": "Información de la Cuenta",
+    "emailAddress": "Dirección de Correo Electrónico",
+    "userId": "ID de Usuario",
+    "comingSoon": "Las funciones de gestión de perfil estarán disponibles pronto. Aquí podrás actualizar tus preferencias e información personal."
+  },
+  "reviews": {
+    "title": "Reseñas de Clientes ({count})",
+    "noReviews": "Aún No Hay Reseñas",
+    "beFirst": "¡Sé el primero en reseñar esta motocicleta!"
+  },
+  "bike": {
+    "perDay": "por día",
+    "reviews": "reseñas",
+    "specs": "Especificaciones",
+    "engine": "Motor",
+    "transmission": "Transmisión",
+    "deposit": "Depósito",
+    "helmetIncluded": "Casco incluido",
+    "features": "Características",
+    "location": "Ubicación",
+    "relatedBikes": "Motos similares",
+    "bookNow": "Reservar ahora",
+    "cancellationPolicy": "Política de cancelación",
+    "freeCancellation": "Cancelación gratuita",
+    "freeCancellationDesc": "Cancela hasta 24 horas antes de tu alquiler para obtener un reembolso completo",
+    "lateCancellation": "Cancelación tardía",
+    "lateCancellationDesc": "Las cancelaciones dentro de 24 horas pueden incurrir en una tarifa del 50%",
+    "noShowPolicy": "Política de no presentación",
+    "noShowPolicyDesc": "Las no presentaciones pierden el monto total del alquiler",
+    "deliveryPickup": "Entrega y recogida",
+    "deliveryOptions": "Opciones de entrega",
+    "pickupOptions": "Opciones de recogida",
+    "freeDeliveryAvailable": "Entrega gratuita disponible",
+    "paidDeliveryAvailable": "Entrega pagada disponible",
+    "freePickupAvailable": "Recogida gratuita disponible",
+    "paidPickupAvailable": "Recogida pagada disponible",
+    "alternativeLocations": "Ubicaciones alternativas",
+    "availableDeliveryTimes": "Horarios de entrega disponibles",
+    "subjectToAvailability": "Sujeto a disponibilidad del proveedor",
+    "paymentsMapsComing": "Pagos y mapas próximamente"
+  },
+  "rental": {
+    "title": "Tu alquiler",
+    "pickupDate": "Fecha de recogida",
+    "returnDate": "Fecha de devolución",
+    "day": "día",
+    "days": "días",
+    "duration": "Duración",
+    "total": "Total",
+    "deposit": "Depósito",
+    "bookButton": "Reservar ahora",
+    "bookNow": "Reservar ahora",
+    "processing": "Procesando...",
+    "bookingSuccess": "¡Solicitud de reserva enviada! (Demo)",
+    "pickupRequired": "La fecha de recogida es obligatoria",
+    "returnRequired": "La fecha de devolución es obligatoria",
+    "pickupPast": "La fecha de recogida no puede ser en el pasado",
+    "returnBeforePickup": "La fecha de devolución debe ser posterior a la de recogida"
+  },
+  "landing": {
+    "featuredTitle": "Motos destacadas",
+    "featuredSubtitle": "Motocicletas mejor valoradas para tu aventura en Lombok",
+    "whyTitle": "¿Por qué Nusa Ride?",
+    "trustedProviders": "Proveedores confiables",
+    "trustedProvidersDesc": "Todos los socios están verificados y bien valorados",
+    "securePayments": "Pagos seguros",
+    "securePaymentsDesc": "Tus transacciones son seguras y protegidas",
+    "easyPickup": "Recogida fácil",
+    "easyPickupDesc": "Ubicaciones convenientes en todo Lombok",
+    "testimonialsTitle": "Lo que dicen los conductores",
+    "ctaTitle": "¿Listo para explorar Lombok?",
+    "ctaSubtitle": "Explora cientos de motos de proveedores confiables",
+    "ctaButton": "Ver todas las motos"
+  },
+  "auth": {
+    "loginTitle": "Bienvenido de nuevo",
+    "loginSubtitle": "Inicia sesión en tu cuenta",
+    "registerTitle": "Crear cuenta",
+    "registerSubtitle": "Únete a Nusa Ride hoy",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "confirmPassword": "Confirmar contraseña",
+    "fullName": "Nombre completo",
+    "loginButton": "Iniciar sesión",
+    "registerButton": "Crear cuenta",
+    "noAccount": "¿No tienes una cuenta?",
+    "hasAccount": "¿Ya tienes una cuenta?",
+    "signUp": "Regístrate",
+    "signIn": "Inicia sesión",
+    "loggingIn": "Iniciando sesión...",
+    "creatingAccount": "Creando cuenta...",
+    "orContinueWith": "O continúa con",
+    "googleSignIn": "Iniciar sesión con Google",
+    "googleSignUp": "Registrarse con Google",
+    "firebaseDisabled": "La autenticación no está configurada. Contacta con soporte.",
+    "invalidCredentials": "Correo o contraseña inválidos",
+    "userNotFound": "No se encontró cuenta con este correo",
+    "tooManyAttempts": "Demasiados intentos fallidos. Inténtalo más tarde.",
+    "loginError": "Error al iniciar sesión. Inténtalo de nuevo.",
+    "googleLoginError": "Error al iniciar sesión con Google. Inténtalo de nuevo.",
+    "passwordMismatch": "Las contraseñas no coinciden",
+    "passwordTooShort": "La contraseña debe tener al menos 6 caracteres.",
+    "emailInUse": "Este correo ya está registrado. Por favor inicia sesión.",
+    "emailExistsSigningIn": "La cuenta existe. Iniciando sesión…",
+    "emailExistsWrongPassword": "Este correo ya está registrado con una contraseña diferente.",
+    "invalidEmail": "Por favor ingresa una dirección de correo válida.",
+    "weakPassword": "La contraseña debe tener al menos 6 caracteres.",
+    "networkError": "Error de red. Verifica tu conexión e inténtalo de nuevo.",
+    "popupClosed": "Inicio de sesión cancelado.",
+    "registerError": "Registro fallido. Inténtalo de nuevo.",
+    "passwordlessTitle": "Inicio de Sesión sin Contraseña",
+    "passwordlessSubtitle": "Te enviaremos un enlace mágico para iniciar sesión",
+    "sendMagicLink": "Enviar enlace mágico",
+    "sendingLink": "Enviando enlace...",
+    "linkSent": "¡Enlace enviado!",
+    "emailLinkSent": "¡Revisa tu correo!",
+    "emailLinkSentDesc": "Te enviamos un enlace de inicio de sesión. Haz clic en el enlace de tu correo para continuar.",
+    "preferPassword": "¿Prefieres usar contraseña?",
+    "signInWithPassword": "Iniciar sesión con contraseña",
+    "signInPasswordless": "Iniciar sesión sin contraseña",
+    "createAccount": "Crear cuenta"
+  },
+  "booking": {
+    "created": "¡Solicitud de reserva enviada!",
+    "signInRequired": "Por favor inicia sesión para reservar",
+    "pickupDate": "Fecha de recogida",
+    "returnDate": "Fecha de devolución",
+    "day": "día",
+    "days": "días",
+    "view": "Ver Detalles",
+    "cancelButton": "Cancelar Reserva",
+    "agreePrefix": "Acepto el",
+    "rentalAgreement": "Acuerdo de Alquiler",
+    "and": "y la",
+    "cancellationPolicy": "Política de Cancelación",
+    "agreeSuffix": "de NUSA RIDE",
+    "confirmTitle": "Confirmar Reserva",
+    "confirmMessage": "Estás a punto de reservar {bikeName} por {days} días.",
+    "total": "Total",
+    "cancelDialog": "Cancelar",
+    "processing": "Procesando...",
+    "confirmButton": "Confirmar Reserva",
+    "validation": {
+      "invalidDates": "La fecha de devolución debe ser posterior a la fecha de recogida",
+      "pickupPast": "La fecha de recogida no puede ser en el pasado",
+      "minOneDayRequired": "La reserva mínima es de 1 día"
+    },
+    "error": {
+      "generic": "Reserva fallida. Por favor inténtalo de nuevo."
+    },
+    "status": {
+      "PENDING": "Pendiente",
+      "CONFIRMED": "Confirmado",
+      "CANCELLED": "Cancelado"
+    },
+    "list": {
+      "title": "Mis Reservas",
+      "subtitle": "Ver y gestionar tus reservas de motocicletas",
+      "empty": "Sin reservas aún",
+      "emptyDescription": "Aún no has hecho ninguna reserva. ¡Empieza a explorar nuestras motos!",
+      "exploreBikes": "Explorar Motos"
+    },
+    "cancel": {
+      "confirm": "¿Cancelar Reserva?",
+      "confirmMessage": "¿Estás seguro de que quieres cancelar esta reserva? Esta acción no se puede deshacer.",
+      "confirmButton": "Sí, Cancelar Reserva",
+      "success": "Reserva cancelada exitosamente",
+      "onlyPending": "Solo se pueden cancelar reservas pendientes",
+      "notFound": "Reserva no encontrada",
+      "notAuthorized": "No estás autorizado para cancelar esta reserva",
+      "signInRequired": "Por favor inicia sesión para cancelar reservas"
+    },
+    "details": {
+      "title": "Detalles de la Reserva",
+      "bookingId": "ID de Reserva",
+      "bookingDetails": "Información de la Reserva",
+      "duration": "Duración",
+      "createdAt": "Reservado el",
+      "cancelledAt": "Cancelado el",
+      "cancelledBy": "Cancelado por",
+      "priceBreakdown": "Desglose de Precio",
+      "pricePerDay": "Precio por día",
+      "numberOfDays": "Número de días",
+      "total": "Total",
+      "notes": "Notas"
+    }
+  },
+  "footer": {
+    "tagline": "Explora Lombok en dos ruedas con alquileres de motocicletas confiables.",
+    "quickLinks": "Enlaces Rápidos",
+    "rentalAgreement": "Contrato de Alquiler",
+    "cancellationPolicy": "Política de Cancelación",
+    "supplierAgreement": "Acuerdo de Proveedor",
+    "copyright": " 2024 NUSA RIDE. Todos los derechos reservados."
+  },
+  "common": {
+    "loading": "Cargando...",
+    "noResults": "No se encontraron resultados",
+    "error": "Ocurrió un error",
+    "errorTitle": "Algo salió mal",
+    "errorMessage": "Ocurrió un error inesperado. Por favor, inténtalo de nuevo.",
+    "tryAgain": "Intentar de nuevo",
+    "goHome": "Ir al inicio"
+  },
+  "dashboard": {
+    "overview": "Resumen",
+    "myBookings": "Mis Reservas",
+    "bikes": "Motos",
+    "bookings": "Reservas",
+    "users": "Usuarios",
+    "providers": "Proveedores",
+    "role": "Rol",
+    "userRole": "Usuario",
+    "providerRole": "Proveedor",
+    "adminRole": "Administrador",
+    "backToSite": "Volver al sitio",
+    "dashboard": "Panel",
+    "welcome": "Bienvenido",
+    "userOverviewDesc": "Gestiona tus reservas y sigue tus viajes",
+    "providerOverviewDesc": "Gestiona tu flota y reservas",
+    "platformMetrics": "Métricas de toda la plataforma",
+    "adminOverview": "Resumen de administrador",
+    "activeBookings": "Reservas activas",
+    "upcomingTrip": "Próximo viaje",
+    "totalSpent": "Total gastado",
+    "none": "Ninguno",
+    "recentBookings": "Reservas recientes",
+    "viewAll": "Ver todo",
+    "noBookings": "Aún no hay reservas",
+    "bike": "Moto",
+    "dates": "Fechas",
+    "status": "Estado",
+    "total": "Total",
+    "days": "Días",
+    "actions": "Acciones",
+    "customer": "Cliente",
+    "manageYourBookings": "Ver y gestionar todas tus reservas",
+    "cancelWarning": "¿Estás seguro de que quieres cancelar tu reserva de",
+    "filterByStatus": "Filtrar por estado",
+    "allStatuses": "Todos los estados",
+    "searchBike": "Buscar moto",
+    "searchPlaceholder": "Buscar por nombre de moto...",
+    "activeFilters": "Filtros activos",
+    "clearAll": "Limpiar todo",
+    "noBookingsFound": "No se encontraron reservas",
+    "thisMonthRevenue": "Ingresos este mes",
+    "providerShare": "Tu parte (85%)",
+    "pendingBookings": "Reservas pendientes",
+    "avgDailyRate": "Tarifa diaria promedio",
+    "earningsChart": "Resumen de ganancias",
+    "chartsComingSoon": "Gráficos próximamente",
+    "quickStats": "Estadísticas rápidas",
+    "totalBikes": "Total de motos",
+    "completedBookings": "Reservas completadas",
+    "confirmedBookings": "Reservas confirmadas",
+    "recentActivity": "Actividad reciente",
+    "manageBikesDesc": "Agregar, editar y eliminar motos de tu flota",
+    "pricePerDay": "Precio por día",
+    "area": "Área",
+    "engine": "Motor",
+    "confirmRemoveBike": "¿Estás seguro de que quieres eliminar esta moto?",
+    "bikeTitle": "Título de la moto",
+    "bikeType": "Tipo de moto",
+    "engineCC": "Motor CC",
+    "manageBookingsDesc": "Aceptar, rechazar y completar reservas",
+    "confirmReject": "¿Estás seguro de que quieres rechazar esta reserva?",
+    "yourShare": "Tu parte",
+    "platformRevenue": "Ingresos de la plataforma",
+    "commission": "comisión",
+    "providerPayouts": "Pagos a proveedores",
+    "share": "parte",
+    "totalUsers": "Total de usuarios",
+    "totalProviders": "Total de proveedores",
+    "completedThisMonth": "Completadas este mes",
+    "topProviders": "Mejores proveedores por pago",
+    "totalPayout": "Pago total",
+    "bookingsByStatus": "Reservas por estado",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "phone": "Teléfono",
+    "rating": "Calificación",
+    "joinedDate": "Fecha de registro",
+    "manageUsersDesc": "Ver y gestionar usuarios de la plataforma",
+    "searchUsers": "Buscar usuarios...",
+    "noUsers": "No se encontraron usuarios",
+    "manageProvidersDesc": "Ver y gestionar proveedores de motos",
+    "searchProviders": "Buscar proveedores...",
+    "noProviders": "No se encontraron proveedores"
+  },
+  "status": {
+    "pending": "Pendiente",
+    "confirmed": "Confirmada",
+    "rejected": "Rechazada",
+    "cancelled": "Cancelada",
+    "completed": "Completada"
+  },
+  "actions": {
+    "add": "Agregar",
+    "edit": "Editar",
+    "remove": "Eliminar",
+    "save": "Guardar",
+    "close": "Cerrar",
+    "cancel": "Cancelar",
+    "accept": "Aceptar",
+    "reject": "Rechazar",
+    "complete": "Completar",
+    "confirmCancel": "Confirmar cancelación",
+    "confirmCancelButton": "Sí, cancelar reserva",
+    "addBike": "Agregar nueva moto",
+    "editBike": "Editar moto"
+  },
+  "favorites": {
+    "addToFavorites": "Agregar a favoritos",
+    "removeFromFavorites": "Quitar de favoritos",
+    "favoritesOnly": "Solo favoritos",
+    "favoritesCount": "Favoritos"
+  },
+  "compare": {
+    "compareTitle": "Comparar motos",
+    "compareButton": "Comparar",
+    "clearSelection": "Limpiar",
+    "specification": "Especificación",
+    "pricePerDay": "Precio por día",
+    "type": "Tipo",
+    "area": "Área",
+    "engine": "Motor",
+    "transmission": "Transmisión",
+    "deposit": "Depósito",
+    "helmetIncluded": "Casco incluido",
+    "rating": "Calificación",
+    "features": "Características",
+    "maxReached": "Máximo 3 motos"
+  },
+  "share": {
+    "shareButton": "Compartir",
+    "linkCopied": "¡Enlace copiado!",
+    "linkCopiedDesc": "El enlace se ha copiado al portapapeles",
+    "copyFailed": "Error al copiar",
+    "copyFailedDesc": "Por favor, inténtalo de nuevo"
+  },
+  "cookie": {
+    "title": "Usamos cookies",
+    "body": "Usamos cookies para mejorar tu experiencia de navegación y analizar nuestro tráfico. Al hacer clic en Aceptar, consientes nuestro uso de cookies.",
+    "accept": "Aceptar",
+    "decline": "Rechazar"
+  },
+  "about": {
+    "metadata": {
+      "title": "Acerca de",
+      "description": "Descubre cómo Nusa Ride ayuda a los viajeros a reservar alquileres de motocicletas confiables en Lombok."
+    },
+    "breadcrumb": {
+      "home": "Inicio",
+      "current": "Acerca de"
+    },
+    "hero": {
+      "title": "Construido para conductores de Lombok.",
+      "subtitle": "Nusa Ride es un mercado que conecta a viajeros con proveedores de motocicletas verificados en Lombok. Busca, compara y reserva con confianza."
+    },
+    "stats": {
+      "providers": "Proveedores Verificados",
+      "bikes": "Motos Listadas",
+      "rating": "Calificación Promedio"
+    },
+    "values": {
+      "trusted": {
+        "title": "Proveedores Confiables",
+        "description": "La verificación manual y las reseñas mantienen alta la calidad."
+      },
+      "secure": {
+        "title": "Precios Transparentes Sin Sorpresas",
+        "description": "Tarifas claras en euros con fotos reales y reseñas verificadas, sin estafas ni negociaciones."
+      },
+      "pickup": {
+        "title": "Recogida Fácil",
+        "description": "Puntos de recogida exactos y recordatorios para tu tranquilidad."
+      }
+    },
+    "howItWorks": {
+      "title": "Cómo funciona Nusa Ride",
+      "search": {
+        "title": "Buscar",
+        "description": "Filtra por área, tipo y presupuesto para encontrar la moto adecuada."
+      },
+      "book": {
+        "title": "Reservar",
+        "description": "Asegura tus fechas con precios transparentes e información de depósito."
+      },
+      "ride": {
+        "title": "Conducir",
+        "description": "Recoge tu moto y explora Lombok libremente."
+      }
+    },
+    "safety": {
+      "title": "Seguridad y Soporte",
+      "helmet": "Opciones de casco y detalles de depósito mostrados por adelantado",
+      "cancellation": "Ventana de cancelación clara y mensajería del proveedor (próximamente)",
+      "verified": "Identidades de proveedores verificadas y calificaciones",
+      "support": "Soporte receptivo durante el horario comercial local"
+    },
+    "testimonials": {
+      "title": "Lo que dicen los conductores"
+    },
+    "cta": {
+      "title": "¿Listo para conducir en Lombok?",
+      "description": "Explora scooters y motos en Kuta, Senggigi y Mataram.",
+      "button": "Explorar Motos"
+    }
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "subtitle": "Todo lo que necesitas saber sobre alquilar con Nusa Ride",
+    "q1": "¿Necesito seguro para alquilar una motocicleta?",
+    "a1": "El seguro básico está incluido con todos los alquileres. Recomendamos comprar cobertura adicional para mayor tranquilidad.",
+    "q2": "¿Qué documentos necesito?",
+    "a2": "Necesitarás una licencia de conducir válida (se recomienda licencia internacional), pasaporte y una tarjeta de crédito para el depósito.",
+    "q3": "¿Dónde puedo recoger la motocicleta?",
+    "a3": "Las ubicaciones de recogida varían según el proveedor. La mayoría ofrece ubicaciones convenientes en Kuta, Senggigi y Mataram. Algunos proveedores también ofrecen entrega en tu alojamiento.",
+    "q4": "¿Cuánto es el depósito?",
+    "a4": "Los depósitos varían según el tipo de moto, típicamente entre €50-€150. El monto completo se reembolsa cuando devuelves la moto en buenas condiciones.",
+    "q5": "¿Cuál es su política de cancelación?",
+    "a5": "Cancelación gratuita hasta 24 horas antes del inicio del alquiler. Las cancelaciones dentro de las 24 horas pueden incurrir en una tarifa.",
+    "q6": "¿Están incluidos los cascos?",
+    "a6": "¡Sí! Todos los alquileres incluyen un casco sin cargo adicional. Recomendamos traer el tuyo para el mejor ajuste y comodidad."
+  },
+  "contact": {
+    "metadata": {
+      "title": "Contacto",
+      "description": "Comunícate con el equipo de Nusa Ride para preguntas, comentarios o asociaciones."
+    },
+    "breadcrumb": {
+      "home": "Inicio",
+      "current": "Contacto"
+    },
+    "hero": {
+      "title": "Contáctanos",
+      "subtitle": "Envíanos un mensaje y te responderemos pronto."
+    },
+    "info": {
+      "email": {
+        "title": "Correo electrónico",
+        "value": "support@nusa-ride.example"
+      },
+      "whatsapp": {
+        "title": "WhatsApp",
+        "value": "+62 0000 000 000 (demo)"
+      },
+      "help": {
+        "title": "Centro de Ayuda",
+        "description": "Consulta las preguntas comunes en nuestra página de FAQ.",
+        "link": "Leer FAQ"
+      }
+    },
+    "location": {
+      "title": "Nuestra Ubicación",
+      "address": "Lombok, Indonesia — Lun–Vie, 9:00–18:00 (WITA)"
+    }
+  },
+  "privacy": {
+    "title": "Política de privacidad",
+    "lastUpdated": "Última actualización",
+    "section1Title": "Información que recopilamos",
+    "section1Content": "Recopilamos información que nos proporcionas directamente, como cuando creas una cuenta, haces una reserva o nos contactas para soporte. Esto incluye tu nombre, dirección de correo electrónico, número de teléfono e información de pago.",
+    "section2Title": "Cómo usamos tu información",
+    "section2Content": "Usamos la información que recopilamos para proporcionar, mantener y mejorar nuestros servicios, procesar tus reservas, enviarte actualizaciones y materiales promocionales, y responder a tus solicitudes.",
+    "section3Title": "Cookies y seguimiento",
+    "section3Content": "Usamos cookies y tecnologías de seguimiento similares para recopilar información sobre tus actividades de navegación y preferencias. Puedes controlar las cookies a través de la configuración de tu navegador.",
+    "section4Title": "Seguridad de datos",
+    "section4Content": "Implementamos medidas de seguridad apropiadas para proteger tu información personal. Sin embargo, ningún método de transmisión por Internet es 100% seguro.",
+    "section5Title": "Tus derechos",
+    "section5Content": "Tienes derecho a acceder, actualizar o eliminar tu información personal. Contáctanos en privacy@nusaride.com para ejercer estos derechos."
+  },
+  "terms": {
+    "title": "Términos de servicio",
+    "lastUpdated": "Última actualización",
+    "section1Title": "Aceptación de términos",
+    "section1Content": "Al acceder y usar Nusa Ride, aceptas y te comprometes a cumplir con estos Términos de Servicio. Si no estás de acuerdo, por favor no uses nuestros servicios.",
+    "section2Title": "Responsabilidades del usuario",
+    "section2Content": "Eres responsable de mantener la confidencialidad de tu cuenta, cumplir con todas las leyes y regulaciones aplicables, y asegurarte de tener las licencias y seguros adecuados para operar una motocicleta.",
+    "section3Title": "Reservas y pagos",
+    "section3Content": "Todas las reservas están sujetas a disponibilidad y confirmación. Los pagos se procesan de forma segura a través de nuestros socios de pago. Las políticas de cancelación varían según el proveedor.",
+    "section4Title": "Responsabilidad y seguro",
+    "section4Content": "Nusa Ride actúa como un mercado que conecta arrendatarios con proveedores. No somos responsables de la condición de las motocicletas o las acciones de proveedores o arrendatarios. El seguro básico está incluido, pero se recomienda cobertura adicional.",
+    "section5Title": "Cambios en los términos",
+    "section5Content": "Nos reservamos el derecho de modificar estos términos en cualquier momento. El uso continuado de nuestros servicios después de los cambios constituye la aceptación de los nuevos términos."
+  },
+  "theme": {
+    "system": "Sistema",
+    "light": "Claro",
+    "dark": "Oscuro"
+  },
+  "explore": {
+    "title": "Explorar Motos",
+    "subtitle": "Encuentra tu moto perfecta en Lombok",
+    "searchPlaceholder": "Buscar por nombre de moto, descripción o área...",
+    "filters": "Filtros",
+    "clearAll": "Limpiar Todo",
+    "bikeType": "Tipo de Moto",
+    "priceRange": "Rango de Precio",
+    "minPrice": "Precio Mínimo",
+    "maxPrice": "Precio Máximo",
+    "area": "Área",
+    "allAreas": "Todas las Áreas",
+    "minRating": "Calificación Mínima",
+    "results": "resultados",
+    "loading": "Cargando...",
+    "noResults": "No se encontraron motos",
+    "noResultsDesc": "Intenta ajustar tus filtros para ver más resultados",
+    "clearFilters": "Limpiar Filtros",
+    "loadMore": "Cargar Más",
+    "remaining": "restantes"
+  },
+  "provider": {
+    "title": "Portal de Proveedor",
+    "subtitle": "Gestiona tu negocio de alquiler de motocicletas",
+    "browseAsUser": "Navegar como Usuario",
+    "nav": {
+      "dashboard": "Panel",
+      "myBikes": "Mis Motos",
+      "bookings": "Reservas",
+      "earnings": "Ganancias"
+    },
+    "dashboard": {
+      "title": "Panel de Proveedor",
+      "subtitle": "Gestiona tus motos y reservas",
+      "pendingRequests": "Solicitudes Pendientes",
+      "activeBookings": "Reservas Activas",
+      "yourEarnings": "Tus Ganancias (85%)",
+      "activeBikes": "Motos Activas",
+      "completedBookings": "Reservas Completadas",
+      "avgDailyRate": "Tarifa Diaria Promedio",
+      "totalRevenue": "Ingresos Totales",
+      "recentBookings": "Reservas Recientes",
+      "noBookings": "Aún no hay reservas",
+      "viewRequests": "Ver solicitudes →",
+      "viewActive": "Ver activas →",
+      "viewDetails": "Ver detalles →",
+      "manageBikes": "Gestionar motos →",
+      "allTime": "Todo el tiempo",
+      "acrossAllBikes": "Entre todas las motos",
+      "beforeCommission": "Antes de comisión (100%)",
+      "viewAll": "Ver todo →",
+      "addFirstBike": "Agrega tu primera moto para comenzar a recibir reservas",
+      "bike": "Moto",
+      "reviewRequests": "Revisar Solicitudes",
+      "reviewRequestsDesc": "Aceptar o rechazar reservas pendientes",
+      "pendingCount": "pendientes",
+      "manageBikesTitle": "Gestionar Motos",
+      "manageBikesDesc": "Agregar, editar o eliminar motos de tu flota",
+      "totalBikesCount": "motos totales",
+      "viewEarnings": "Ver Ganancias",
+      "viewEarningsDesc": "Seguir tus ingresos y pagos",
+      "loading": "..."
+    },
+    "bikes": {
+      "title": "Gestión de Motos",
+      "subtitle": "Gestiona tu inventario de motocicletas",
+      "addNew": "Agregar Nueva Moto",
+      "totalBikes": "Total de Motos",
+      "activeBikes": "Motos Activas",
+      "inactiveBikes": "Motos Inactivas",
+      "noBikes": "Aún no hay motos",
+      "noBikesDesc": "Comienza agregando tu primera motocicleta a tu inventario",
+      "addFirst": "Agregar Tu Primera Moto",
+      "noImage": "Sin Imagen",
+      "dailyRate": "Tarifa Diaria",
+      "type": "Tipo",
+      "active": "Activa",
+      "inactive": "Inactiva",
+      "edit": "Editar",
+      "delete": "Eliminar",
+      "confirmDelete": "¿Estás seguro de que quieres eliminar esta moto? Esta acción no se puede deshacer.",
+      "deleteBikeTitle": "Eliminar Moto",
+      "deleteBikeMessage": "¿Estás seguro de que quieres eliminar \"{title}\"? Esta acción no se puede deshacer y eliminará todos los datos asociados.",
+      "errorTitle": "Error",
+      "failedToDelete": "No se pudo eliminar la moto",
+      "failedToDeleteRetry": "No se pudo eliminar la moto. Por favor, inténtalo de nuevo.",
+      "failedToAdd": "No se pudo agregar la moto",
+      "failedToUpdate": "No se pudo actualizar la moto",
+      "failedToToggle": "No se pudo cambiar la disponibilidad",
+      "markInactive": "Marcar como inactiva",
+      "markActive": "Marcar como activa",
+      "rejected": "Rechazada",
+      "rejectedByAdmin": "Rechazada por Admin",
+      "cannotEdit": "No se puede editar moto rechazada",
+      "cannotActivate": "No se puede activar moto rechazada",
+      "editBike": "Editar moto",
+      "deleteBikeAction": "Eliminar moto",
+      "loading": "..."
+    },
+    "bookings": {
+      "title": "Solicitudes de Reserva",
+      "subtitle": "Gestiona las solicitudes de reserva de los clientes",
+      "all": "Todas",
+      "pending": "Pendientes",
+      "accepted": "Aceptadas",
+      "confirmed": "Confirmadas",
+      "completed": "Completadas",
+      "rejected": "Rechazadas",
+      "cancelled": "Canceladas",
+      "noBookings": "Aún no hay reservas",
+      "noPending": "No hay reservas pendientes",
+      "pendingDesc": "Las nuevas solicitudes de reserva aparecerán aquí",
+      "acceptBooking": "Aceptar Reserva",
+      "rejectBooking": "Rechazar Reserva",
+      "markCompleted": "Marcar como Completada",
+      "processing": "Procesando...",
+      "confirmAccept": "¿Estás seguro de que quieres aceptar esta solicitud de reserva?",
+      "confirmReject": "¿Estás seguro de que quieres rechazar esta solicitud de reserva?",
+      "confirmComplete": "¿Marcar esta reserva como completada? Esta acción confirma que el alquiler se ha completado con éxito.",
+      "bookingId": "ID de Reserva",
+      "yourShare": "Tu parte",
+      "yourShareWithPercent": "Tu parte: {amount} (85%)",
+      "pickupDate": "Fecha de Recogida",
+      "returnDate": "Fecha de Devolución",
+      "duration": "Duración",
+      "days": "días",
+      "area": "Área",
+      "customer": "Cliente",
+      "userId": "ID de Usuario",
+      "completedMsg": "Esta reserva ha sido completada",
+      "rejectedMsg": "Rechazaste esta reserva",
+      "cancelledMsg": "Esta reserva fue cancelada por el cliente",
+      "created": "Creada",
+      "updated": "Actualizada",
+      "bike": "Moto",
+      "acceptTitle": "Aceptar Reserva",
+      "rejectTitle": "Rechazar Reserva",
+      "completeTitle": "Completar Reserva",
+      "errorTitle": "Error",
+      "failedToAccept": "No se pudo aceptar la reserva",
+      "failedToReject": "No se pudo rechazar la reserva",
+      "failedToComplete": "No se pudo completar la reserva",
+      "failedToAcceptRetry": "No se pudo aceptar la reserva. Por favor, inténtalo de nuevo.",
+      "failedToRejectRetry": "No se pudo rechazar la reserva. Por favor, inténtalo de nuevo.",
+      "failedToCompleteRetry": "No se pudo completar la reserva. Por favor, inténtalo de nuevo.",
+      "noFilteredBookings": "No hay reservas {status}",
+      "bookingsWillAppear": "Las reservas aparecerán cuando los clientes hagan solicitudes",
+      "confirm": "Confirmar",
+      "cancel": "Cancelar"
+    },
+    "earnings": {
+      "title": "Ganancias y Pagos",
+      "subtitle": "Sigue tus ingresos y desglose de comisiones",
+      "exportReport": "Exportar Informe",
+      "yourEarnings": "Tus Ganancias (85%)",
+      "totalRevenue": "Ingresos Totales (100%)",
+      "platformFee": "Tarifa de Plataforma (15%)",
+      "completedBookings": "Reservas Completadas",
+      "thisMonth": "Este mes",
+      "beforeCommission": "Antes de comisión",
+      "allTime": "Todo el Tiempo",
+      "totalEarnings": "Ganancias Totales (Tu Parte)",
+      "totalRevenueGenerated": "Ingresos Totales Generados",
+      "totalCompleted": "Total de Reservas Completadas",
+      "lastSixMonths": "Últimos 6 Meses",
+      "bookingsCompleted": "reservas completadas",
+      "from": "de",
+      "total": "total",
+      "recentCompleted": "Reservas Completadas Recientes",
+      "noCompleted": "Aún no hay reservas completadas",
+      "commissionInfo": "💡 Estructura de Comisión",
+      "commissionKeep": "Te quedas con el 85% de cada ingreso de reserva",
+      "commissionPlatform": "Tarifa de plataforma: 15% (cubre procesamiento de pagos, alojamiento, soporte)",
+      "commissionPayout": "Los pagos se procesan dentro de 7 días hábiles después de completar la reserva",
+      "commissionNoFees": "Sin tarifas ocultas o cargos"
+    },
+    "earnings": {
+      "title": "Ganancias",
+      "subtitle": "Rastrea tus ingresos y pagos",
+      "totalEarnings": "Ganancias Totales (Tu Parte)",
+      "allTime": "Todo el tiempo",
+      "thisMonth": "Este Mes",
+      "growth": "+0% desde el mes pasado",
+      "pending": "Pago Pendiente",
+      "pendingDesc": "Procesando",
+      "history": "Historial de Ganancias",
+      "noEarnings": "Aún no hay ganancias. Comienza a aceptar reservas para ver tus ingresos aquí.",
+      "transactionDetails": "Detalles de la Transacción",
+      "completedBookings": "reservas completadas",
+      "yourShare": "Tu parte",
+      "bikeDetails": "Detalles de la Moto",
+      "rentalPeriod": "Período de Alquiler",
+      "days": "días",
+      "paymentBreakdown": "Desglose de Pago",
+      "subtotal": "Subtotal",
+      "platformFee": "Tarifa de Plataforma (15%)",
+      "yourEarnings": "Tus Ganancias",
+      "status": "Estado",
+      "completedAt": "Completado el",
+      "active": "Activo",
+      "completed": "Completado",
+      "pending": "Pendiente",
+      "rejected": "Rechazado"
+    },
+    "bikeForm": {
+      "title": {
+        "add": "Agregar Nueva Moto",
+        "edit": "Editar Moto"
+      },
+      "sections": {
+        "basicInfo": "Información Básica",
+        "bikeImage": "Imagen de la Moto",
+        "bikeImageDesc": "Sube una foto de tu motocicleta.",
+        "location": "Ubicación",
+        "pricing": "Precios",
+        "cancellationPolicy": "Política de Cancelación",
+        "cancellationPolicyDesc": "Elige la política de cancelación que se aplica a este alquiler de motocicleta",
+        "features": "Características",
+        "featuresDesc": "Selecciona todas las características que se aplican a esta motocicleta",
+        "additionalSpecs": "Especificaciones Adicionales",
+        "delivery": "Opciones de Entrega y Recogida",
+        "pickupLocations": "Ubicaciones de Recogida y Devolución",
+        "pickupLocationsDesc": "Agrega ubicaciones donde los clientes pueden recoger o devolver la motocicleta",
+        "options": "Opciones"
+      },
+      "fields": {
+        "bikeTitle": "Título de la Moto",
+        "description": "Descripción",
+        "type": "Tipo",
+        "engineCC": "CC del Motor",
+        "transmission": "Transmisión",
+        "area": "Área",
+        "address": "Dirección",
+        "dailyPrice": "Precio Diario (EUR)",
+        "deposit": "Depósito de Seguridad (EUR)",
+        "deliveryFee": "Tarifa de Entrega (EUR)"
+      },
+      "placeholders": {
+        "bikeTitle": "ej., Honda PCX 160 - Scooter Premium",
+        "description": "Describe tu moto...",
+        "area": "ej., Kuta, Senggigi",
+        "address": "Dirección completa",
+        "customLocation": "Agregar ubicación personalizada (ej., Área de playa remota)"
+      },
+      "features": {
+        "surfRack": "Portatablas Disponible (para tablas de surf/equipo)",
+        "phoneHolder": "Soporte para Teléfono / Montaje Móvil"
+      },
+      "delivery": {
+        "freeTitle": "Entrega y Recogida Flexible Gratis",
+        "freeDesc": "Ofrecer servicio de entrega y recogida gratis",
+        "paidTitle": "Entrega y Recogida Flexible de Pago",
+        "paidDesc": "Cobrar una tarifa suplementaria por el servicio de entrega"
+      },
+      "options": {
+        "includeHelmet": "Incluir casco"
+      },
+      "buttons": {
+        "cancel": "Cancelar",
+        "saving": "Guardando...",
+        "addBike": "Agregar Moto",
+        "saveChanges": "Guardar Cambios"
+      },
+      "note": "Nota",
+      "cancellationPolicyNote": "La política de cancelación seleccionada se mostrará a los clientes durante la reserva.",
+      "viewFullPolicy": "Ver detalles completos de la política",
+      "quickAdd": "Agregar Rápido",
+      "add": "Agregar",
+      "selectedLocations": "Ubicaciones Seleccionadas ({count})"
+    }
+  },
+  "cancellationPolicy": {
+    "metadata": {
+      "title": "Política de Cancelación",
+      "description": "Política de Cancelación y Reembolso para NUSA RIDE Alquiler de Motocicletas."
+    },
+    "breadcrumb": {
+      "home": "Inicio",
+      "current": "Política de Cancelación"
+    },
+    "hero": {
+      "title": "📋 Política de Cancelación y Reembolso",
+      "subtitle": "Opciones flexibles para tus reservas de alquiler de motocicletas"
+    },
+    "intro": "En NUSA RIDE, entendemos que los planes de viaje pueden cambiar. Por eso ofrecemos tres políticas de cancelación diferentes para adaptarse a tus necesidades. La política que se aplica a tu reserva depende de la opción seleccionada por el proveedor de motocicletas al momento de la publicación.",
+    "policy1": {
+      "title": "1. Flexibilidad Total - Viaje Sin Preocupaciones",
+      "subtitle": "Ideal para viajeros que valoran la máxima flexibilidad",
+      "refundTitle": "Condiciones de Reembolso:",
+      "condition1": "7 días o más antes de la recogida: 100% de reembolso",
+      "condition2": "3-6 días antes de la recogida: 75% de reembolso",
+      "condition3": "1-2 días antes de la recogida: 50% de reembolso",
+      "condition4": "Menos de 24 horas o no presentarse: Sin reembolso"
+    },
+    "policy2": {
+      "title": "2. Estándar - Ruta Planificada",
+      "subtitle": "Opción equilibrada para planes de viaje confirmados",
+      "refundTitle": "Condiciones de Reembolso:",
+      "condition1": "30 días o más antes de la recogida: 90% de reembolso",
+      "condition2": "15-29 días antes de la recogida: 50% de reembolso",
+      "condition3": "7-14 días antes de la recogida: 25% de reembolso",
+      "condition4": "Menos de 7 días o no presentarse: Sin reembolso"
+    },
+    "policy3": {
+      "title": "3. Restrictiva - Reserva Firme",
+      "subtitle": "Para reservas a largo plazo y totalmente confirmadas",
+      "refundTitle": "Condiciones de Reembolso:",
+      "condition1": "60 días o más antes de la recogida: 75% de reembolso",
+      "condition2": "30-59 días antes de la recogida: 50% de reembolso",
+      "condition3": "Menos de 30 días o no presentarse: Sin reembolso"
+    },
+    "additional": {
+      "title": "Cláusulas Adicionales",
+      "forceMajeure": {
+        "title": "Fuerza Mayor y Circunstancias Extraordinarias",
+        "description": "En casos de desastres naturales, emergencias de salud pública (por ejemplo, pandemias), restricciones de viaje gubernamentales u otros eventos imprevistos fuera del control de NUSA RIDE o del proveedor, se ofrecerá un reembolso completo del 100% o un vale de crédito independientemente de la política de cancelación, sujeto a verificación y documentación."
+      },
+      "modifications": {
+        "title": "Modificaciones a Reservas Existentes",
+        "intro": "Si deseas modificar fechas o elección de motocicleta en lugar de cancelar:",
+        "point1": "Las modificaciones solicitadas con más de 7 días antes de la recogida pueden incurrir en una pequeña tarifa administrativa.",
+        "point2": "Las modificaciones dentro de los 7 días de la recogida están sujetas a la disponibilidad del proveedor y pueden resultar en ajustes de precio."
+      },
+      "noShow": {
+        "title": "Política de No Presentación",
+        "description": "Si el cliente no se presenta en el momento y lugar acordados sin previo aviso de cancelación, la reserva se considerará como \"No Presentación\" y no se otorgará ningún reembolso bajo ninguna de las tres políticas."
+      }
+    },
+    "howToCancel": {
+      "title": "Cómo Cancelar una Reserva",
+      "step1": "Inicia sesión en tu cuenta de NUSA RIDE",
+      "step2": "Ve a \"Mis Reservas\"",
+      "step3": "Selecciona la reserva que deseas cancelar",
+      "step4": "Haz clic en \"Cancelar Reserva\" y sigue las instrucciones",
+      "step5": "Los reembolsos se procesarán dentro de 5-10 días hábiles a tu método de pago original"
+    },
+    "footer": {
+      "importantLabel": "Importante:",
+      "importantText": "La política de cancelación aplicable se indica claramente durante el proceso de reserva y en tu correo electrónico de confirmación de reserva. Por favor, revísala cuidadosamente antes de confirmar tu reserva.",
+      "lastUpdatedLabel": "Última actualización:",
+      "lastUpdatedDate": "11 de diciembre de 2025"
+    },
+    "backToHome": "Volver al Inicio"
+  },
+  "termsAndConditions": {
+    "metadata": {
+      "title": "Contrato de Alquiler",
+      "description": "Contrato de Reserva y Alquiler de Motocicletas - Términos y Condiciones de NUSA RIDE."
+    },
+    "breadcrumb": {
+      "home": "Inicio",
+      "current": "Contrato de Alquiler"
+    },
+    "hero": {
+      "title": "🛵 Contrato de Reserva y Alquiler de Motocicletas",
+      "subtitle": "Términos y Condiciones de NUSA RIDE"
+    },
+    "section1": {
+      "title": "1. Rol de NUSA RIDE y Propósito del Alquiler",
+      "purpose": {
+        "title": "1.1. Propósito",
+        "text": "El propósito de este acuerdo es el alquiler temporal de la motocicleta detallada en la Confirmación de Reserva (\"La Motocicleta\")."
+      },
+      "role": {
+        "title": "1.2. Rol de NUSA RIDE (Agente de Reservas)",
+        "text": "El Cliente reconoce que NUSA RIDE actúa ÚNICAMENTE como AGENTE DE RESERVAS y procesador de pagos. El contrato de alquiler, la responsabilidad por la condición de la motocicleta, su mantenimiento y el servicio directo son directamente entre El Proveedor Local y El Cliente."
+      }
+    },
+    "section2": {
+      "title": "2. Requisitos Esenciales para la Recogida",
+      "intro": "El Cliente y cualquier conductor adicional autorizado deben presentar lo siguiente al Proveedor Local en el momento de la recogida:",
+      "personalDoc": "Documentación Personal: Pasaporte válido o Documento de Identidad.",
+      "license": "Licencia de Conducir: Licencia de Conducir de Motocicleta válida (nacional y/o Permiso Internacional de Conducir, según las leyes vigentes en Indonesia).",
+      "confirmation": "Confirmación: La Confirmación de Reserva de NUSA RIDE.",
+      "minAge": "Edad Mínima: El conductor debe tener al menos 18 años.",
+      "warning": "⚠️ Importante: El incumplimiento de los requisitos legales de conducción de Indonesia anula cualquier acuerdo de seguro y exime a NUSA RIDE y al Proveedor Local de toda responsabilidad."
+    },
+    "section3": {
+      "title": "3. Condiciones Económicas y Financieras",
+      "payment": {
+        "title": "3.1. Pago del Alquiler",
+        "text": "El precio total del alquiler se paga a través de NUSA RIDE. El Proveedor Local no está obligado a entregar La Motocicleta sin confirmación de este pago."
+      },
+      "cancellation": {
+        "title": "3.2. Cancelación",
+        "text": "Las cancelaciones se rigen por la Política de Cancelación seleccionada en el momento de la reserva, que es aceptada por El Cliente.",
+        "link": "Ver Política de Cancelación"
+      }
+    },
+    "section4": {
+      "title": "4. Uso de la Motocicleta y Seguro",
+      "responsibility": {
+        "title": "4.1. Responsabilidad y Prohibiciones",
+        "intro": "El Cliente acepta usar La Motocicleta con la máxima diligencia. Las siguientes acciones están ESTRICTAMENTE PROHIBIDAS y anulan la cobertura de cualquier seguro:",
+        "alcohol": "Conducir bajo la influencia de alcohol, drogas o cualquier sustancia que afecte las capacidades.",
+        "subletting": "Subarrendar, ceder o permitir que un tercero no autorizado conduzca.",
+        "overload": "Exceder el número máximo de pasajeros o la capacidad de carga autorizada.",
+        "offroad": "Conducir fuera de carreteras pavimentadas o en áreas expresamente prohibidas (ej., playas, arrozales o senderos extremos).",
+        "racing": "Participar en competiciones, carreras o pruebas de velocidad/resistencia."
+      },
+      "accident": {
+        "title": "4.2. Procedimiento en Caso de Accidente",
+        "text": "El Cliente debe, en caso de accidente: Proteger la escena, llamar inmediatamente a la policía (si corresponde) y notificar al Proveedor Local sin demora. El Cliente nunca debe admitir culpa o acordar acuerdos de pago sin el consentimiento expreso del Proveedor Local."
+      }
+    },
+    "section5": {
+      "title": "5. 📢 EXONERACIÓN DE RESPONSABILIDAD DE NUSA RIDE",
+      "subtitle": "CLÁUSULA CRÍTICA: POR FAVOR LEA CUIDADOSAMENTE.",
+      "intro": "NUSA RIDE está EXPRESAMENTE EXONERADA Y LIBERADA de toda responsabilidad civil, penal, administrativa o de cualquier otra índole derivada de:",
+      "accident": "Cualquier accidente de tráfico, lesión personal o daño a la propiedad durante el período de alquiler.",
+      "mechanical": "Fallas mecánicas o técnicas, o la calidad y mantenimiento de La Motocicleta.",
+      "breach": "Incumplimiento de cualquier obligación (incluida la no disponibilidad de la motocicleta) por parte del Proveedor Local.",
+      "fines": "Multas, sanciones, infracciones de tráfico o cargos impuestos por las autoridades locales.",
+      "conclusion": "La responsabilidad por el uso de La Motocicleta y cualquier incidente recae enteramente en El Proveedor Local y El Cliente."
+    },
+    "section6": {
+      "title": "6. Devolución",
+      "deadlines": {
+        "title": "6.1. Plazos",
+        "text": "La Motocicleta debe devolverse en la fecha, hora y lugar estipulados en la reserva. Cualquier retraso resultará en cargos adicionales aplicados por El Proveedor Local."
+      },
+      "fuel": {
+        "title": "6.2. Combustible",
+        "text": "La Motocicleta debe devolverse con el mismo nivel de combustible que cuando se recogió. De lo contrario, El Proveedor Local puede cobrar el costo del combustible más una tarifa administrativa."
+      }
+    },
+    "footer": {
+      "acknowledgment": "Al proceder con su reserva, usted reconoce que ha leído, comprendido y acepta estar sujeto a este Contrato de Alquiler.",
+      "lastUpdatedLabel": "Última actualización:",
+      "lastUpdatedDate": "11 de diciembre de 2025"
+    },
+    "backToHome": "Volver al Inicio"
+  },
+  "supplierAgreement": {
+    "metadata": {
+      "title": "Acuerdo de Proveedor",
+      "description": "Acuerdo de Intermediación, Suministro y Colaboración de NUSA RIDE para Operadores de Alquiler."
+    },
+    "breadcrumb": {
+      "home": "Inicio",
+      "current": "Acuerdo de Proveedor"
+    },
+    "hero": {
+      "title": "🤝 Acuerdo de Intermediación, Suministro y Colaboración",
+      "subtitle": "Lugar de Ejecución: Indonesia"
+    },
+    "parties": {
+      "title": "Partes Contratantes",
+      "intermediary": {
+        "title": "A. EL INTERMEDIARIO (LA PLATAFORMA DE RESERVAS)",
+        "legalName": "Nombre Legal:",
+        "legalNameValue": "[NOMBRE LEGAL COMPLETO DE SU EMPRESA / NUSA RIDE]",
+        "representedBy": "Representado por:",
+        "representedByValue": "[NOMBRE Y TÍTULO DEL REPRESENTANTE LEGAL]",
+        "address": "Dirección Registrada:",
+        "addressValue": "[DIRECCIÓN COMPLETA DE SU EMPRESA]",
+        "registration": "Número de Registro/CIF:",
+        "registrationValue": "[NÚMERO DE REGISTRO COMERCIAL]",
+        "email": "Correo electrónico:",
+        "emailValue": "[CORREO ELECTRÓNICO DE CONTACTO DE LA PLATAFORMA]",
+        "hereinafter": "(En adelante, \"NUSA RIDE\" o \"EL INTERMEDIARIO\")"
+      },
+      "supplier": {
+        "title": "B. EL PROVEEDOR (EL OPERADOR DE ALQUILER)",
+        "legalName": "Nombre Legal:",
+        "legalNameValue": "[NOMBRE COMPLETO DE LA EMPRESA O INDIVIDUO PROVEEDOR]",
+        "representedBy": "Representado por:",
+        "representedByValue": "[NOMBRE Y TÍTULO DEL REPRESENTANTE LEGAL/PROPIETARIO]",
+        "address": "Dirección/Base de Operaciones:",
+        "addressValue": "[DIRECCIÓN COMPLETA EN LOMBOK]",
+        "registration": "Número de Registro/CIF:",
+        "registrationValue": "[NÚMERO DE REGISTRO INDONESIO (PMA/PT/ETC)]",
+        "email": "Correo electrónico:",
+        "emailValue": "[CORREO ELECTRÓNICO DE CONTACTO DEL PROVEEDOR]",
+        "hereinafter": "(En adelante, \"EL PROVEEDOR\")"
+      }
+    },
+    "clause1": {
+      "title": "1. Propósito del Acuerdo y Rol de Nusa Ride",
+      "purpose": {
+        "title": "1.1. Propósito",
+        "text": "El Proveedor designa a Nusa Ride como su Agente Comercial no exclusivo para la promoción, publicidad, gestión de reservas y cobro de sus motocicletas disponibles para alquiler en la región de Lombok (los \"Servicios\")."
+      },
+      "function": {
+        "title": "1.2. Función de Nusa Ride",
+        "text": "Nusa Ride actuará en nombre y por cuenta del Proveedor. El contrato de alquiler final siempre se ejecuta entre el Proveedor y el Cliente final."
+      }
+    },
+    "clause2": {
+      "title": "2. Obligaciones del Proveedor",
+      "supply": "2.1. Garantía de Suministro: El Proveedor garantiza que todas las motocicletas ofrecidas cumplen con la ley indonesia, poseen los permisos necesarios y están en perfectas condiciones de funcionamiento y legalmente aptas para alquiler.",
+      "insurance": "2.2. Seguro Obligatorio: El Proveedor debe mantener pólizas válidas de seguro de responsabilidad civil y cualquier otro seguro obligatorio requerido por la ley indonesia.",
+      "pricing": "2.3. Precios y Disponibilidad: El Proveedor mantendrá actualizada en tiempo real la información sobre precios, disponibilidad de inventario y características de las motocicletas.",
+      "service": "2.4. Servicio al Cliente: El Proveedor es el único responsable de la entrega, recogida, condición del vehículo y atención al cliente durante el período de alquiler."
+    },
+    "clause3": {
+      "title": "3. Obligaciones del Intermediario (Nusa Ride)",
+      "platform": "3.1. Gestión de Plataforma: Nusa Ride será responsable de mantener y gestionar la plataforma de reservas.",
+      "collection": "3.2. Cobro y Facturación: Nusa Ride gestionará el cobro del monto del alquiler del Cliente en nombre del Proveedor.",
+      "settlement": "3.3. Liquidación: Nusa Ride liquidará el monto total del alquiler al Proveedor, menos la Comisión acordada (Cláusula 4), dentro de (DÍA DESPUÉS DE LA FECHA DE RECOGIDA DE LA MOTOCICLETA) días hábiles siguientes a la fecha en que el Cliente recoge la motocicleta."
+    },
+    "clause4": {
+      "title": "4. Régimen Económico, Comisiones e Incentivos",
+      "standard": {
+        "title": "4.1. Comisión Estándar",
+        "text": "Comisión del 15% sobre el precio base de cada reserva completada"
+      },
+      "taxes": {
+        "title": "4.2. Impuestos",
+        "text": "Se entenderá que la Comisión [INCLUYE/EXCLUYE] los impuestos aplicables."
+      },
+      "launch": {
+        "title": "4.3. ✨ Programa de Lanzamiento para Nuevos Proveedores",
+        "highlight": "¡Primeras 3 reservas: Solo 5% de comisión!",
+        "text": "El Proveedor se beneficiará de una Comisión Reducida del 5% para sus primeras 3 (tres) reservas confirmadas y completadas."
+      },
+      "performance": {
+        "title": "4.4. 🌟 Programa de Bonificación por Rendimiento y Lealtad (\"Nusa Star\")",
+        "highlight": "¡Mantén calificación de 4.8+ estrellas = 24 reservas GRATIS al año!",
+        "text": "Los Proveedores que mantengan una calificación promedio de 4.8 estrellas o superior durante los últimos 12 meses calificarán para un bono:",
+        "bonus": "Bono: Exención total de la Comisión para las primeras 2 (dos) reservas de cada mes, durante el año siguiente (24 reservas en total)."
+      },
+      "volume": {
+        "title": "4.5. 🚀 Descuento Progresivo por Alto Volumen de Reservas",
+        "tableHeader1": "Reservas Mensuales",
+        "tableHeader2": "Descuento Aplicado",
+        "tier1": "250+",
+        "tier1Discount": "30% de descuento",
+        "tier2": "400+",
+        "tier2Discount": "50% de descuento",
+        "tier3": "500+",
+        "tier3Discount": "100% de exención (GRATIS)"
+      }
+    },
+    "clause5": {
+      "title": "5. RESPONSABILIDAD, EXONERACIÓN Y PENALIZACIONES",
+      "exoneration": {
+        "title": "5.1. EXONERACIÓN TOTAL DE NUSA RIDE",
+        "text": "El Proveedor acepta y reconoce que Nusa Ride no tiene responsabilidad, directa o indirecta, por la provisión efectiva del servicio de alquiler. La responsabilidad por la condición del vehículo, seguridad, accidentes y cumplimiento del servicio recae únicamente en el Proveedor."
+      },
+      "indemnity": {
+        "title": "5.2. CLÁUSULA DE INDEMNIZACIÓN",
+        "text": "El Proveedor se compromete a INDEMNIZAR Y MANTENER INDEMNE a Nusa Ride de cualquier reclamo, demanda o acción legal iniciada por terceros (incluidos Clientes) relacionada con el alquiler de las Motocicletas, asumiendo todos los costos legales y daños."
+      },
+      "reputational": {
+        "title": "5.3. 💸 Indemnización por Daño Reputacional",
+        "text": "Si Nusa Ride determina que el Proveedor ha dañado su imagen y reputación a través de comentarios consistentemente negativos o reseñas negativas, el Proveedor pagará a El Intermediario una Indemnización Fija de IDR 10,000,000 (Diez Millones de Rupias Indonesias). Este monto se deducirá inmediatamente de las liquidaciones pendientes."
+      },
+      "penalty": {
+        "title": "5.4. 🚫 Penalización por Falta de Provisión del Servicio Contratado",
+        "text1": "Si el Proveedor no proporciona el servicio contratado al Cliente, el Proveedor será responsable del reembolso completo.",
+        "text2": "Penalización Económica: El Proveedor perderá el derecho al cobro de liquidaciones sucesivas para reservas futuras, hasta que se amortice una penalización equivalente a 25 (veinticinco) veces el monto total de la reserva afectada."
+      }
+    },
+    "clause6": {
+      "title": "6. Duración y Terminación",
+      "duration": {
+        "title": "6.1. Duración",
+        "text": "Este Acuerdo tendrá un plazo inicial de [2] años, renovable automáticamente por dos años adicionales."
+      },
+      "termination": {
+        "title": "6.2. Terminación por Calidad",
+        "text": "Nusa Ride puede terminar unilateralmente el acuerdo si el Proveedor no cumple con los estándares de calidad o seguridad, o si la calificación promedio de sus servicios cae significativamente. El Proveedor seguirá siendo responsable del pago de cualquier reserva futura potencial y no tendrá derecho a reclamar las comisiones aplicadas por NUSA RIDE."
+      }
+    },
+    "clause7": {
+      "title": "7. Ley Aplicable y Jurisdicción",
+      "law": "7.1. Este Acuerdo se regirá e interpretará de acuerdo con las leyes de [JURISDICCIÓN, ej., la República de Indonesia].",
+      "jurisdiction": "7.2. Cualquier disputa se someterá a la jurisdicción de los tribunales de [CIUDAD O DISTRITO JUDICIAL, ej., Mataram, Lombok]."
+    },
+    "signature": {
+      "title": "FIRMADO POR LAS PARTES",
+      "intermediaryTitle": "POR EL INTERMEDIARIO (NUSA RIDE)",
+      "supplierTitle": "POR EL PROVEEDOR",
+      "name": "Nombre:",
+      "nameValue": "[NOMBRE DEL REPRESENTANTE LEGAL]",
+      "roleTitle": "Título:",
+      "titleValue": "[TÍTULO]",
+      "supplierNameValue": "[NOMBRE DEL REPRESENTANTE LEGAL/PROPIETARIO]",
+      "supplierTitleValue": "[TÍTULO/PROPIETARIO]",
+      "signatureLabel": "Firma: ______________________________"
+    },
+    "backToHome": "Volver al Inicio"
+  }
+}

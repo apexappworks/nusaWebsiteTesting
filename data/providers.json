@@ -1,0 +1,32 @@
+[
+  {
+    "id": "p_lombok_rentals",
+    "name": "Lombok Rentals",
+    "email": "contact@lombokmotors.com",
+    "phone": "+62 370 123 4567",
+    "address": "Jl. Raya Senggigi No. 45, Senggigi",
+    "joinedDate": "2024-01-10",
+    "rating": 4.8,
+    "totalBikes": 8
+  },
+  {
+    "id": "p_sunset_scoots",
+    "name": "Sunset Scoots",
+    "email": "hello@sunsetscoots.id",
+    "phone": "+62 370 987 6543",
+    "address": "Jl. Pantai Kuta, Kuta",
+    "joinedDate": "2024-03-20",
+    "rating": 4.9,
+    "totalBikes": 6
+  },
+  {
+    "id": "p_island_rides",
+    "name": "Island Rides",
+    "email": "info@islandrides.com",
+    "phone": "+62 370 555 1234",
+    "address": "Jl. Pejanggik, Mataram",
+    "joinedDate": "2024-05-12",
+    "rating": 4.7,
+    "totalBikes": 4
+  }
+]

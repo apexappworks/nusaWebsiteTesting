@@ -1,0 +1,271 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // ============================================================================
+    // HELPER FUNCTIONS
+    // ============================================================================
+    
+    // Check if user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    // Get the authenticated user's ID
+    function currentUserId() {
+      return request.auth.uid;
+    }
+    
+    // Check if user has a specific role
+    function hasRole(role) {
+      return isAuthenticated() && 
+             get(/databases/$(database)/documents/users/$(currentUserId())).data.role == role;
+    }
+    
+    // Check if user is admin
+    function isAdmin() {
+      return hasRole('admin');
+    }
+    
+    // Check if user is a provider
+    function isProvider() {
+      return hasRole('provider');
+    }
+    
+    // Get provider ID for current user
+    function getProviderId() {
+      return get(/databases/$(database)/documents/users/$(currentUserId())).data.providerId;
+    }
+    
+    // Check if user owns the provider account
+    function ownsProvider(providerId) {
+      return isAuthenticated() && getProviderId() == providerId;
+    }
+    
+    // ============================================================================
+    // BIKES COLLECTION
+    // ============================================================================
+    
+    match /bikes/{bikeId} {
+      // Public read: Only active bikes are visible to unauthenticated users
+      allow read: if resource.data.active == true || isAuthenticated();
+      
+      // Create: Only providers can create bikes
+      allow create: if isProvider() && 
+                       request.resource.data.providerId == getProviderId() &&
+                       request.resource.data.active is bool;
+      
+      // Update: Only the owning provider or admin can update
+      allow update: if (isProvider() && resource.data.providerId == getProviderId()) ||
+                       isAdmin();
+      
+      // Delete: Only admin can delete (soft delete preferred via active=false)
+      allow delete: if isAdmin();
+      
+      // Bike's booking index subcollection
+      match /bookings/{bookingId} {
+        allow read: if isAuthenticated();
+        allow write: if isAuthenticated();
+      }
+    }
+    
+    // ============================================================================
+    // BOOKINGS COLLECTION
+    // ============================================================================
+    
+    match /bookings/{bookingId} {
+      
+      // READ RULES
+      // Users can read their own bookings
+      // Providers can read bookings for their bikes
+      // Admins can read all bookings
+      allow read: if isAuthenticated() && (
+        resource.data.userId == currentUserId() ||
+        resource.data.providerId == getProviderId() ||
+        isAdmin()
+      );
+      
+      // CREATE RULES
+      // Only authenticated users can create bookings
+      allow create: if isAuthenticated() &&
+        // Must be booking for themselves
+        request.resource.data.userId == currentUserId() &&
+        
+        // Required fields must be present
+        request.resource.data.keys().hasAll([
+          'bookingId', 'userId', 'bikeId', 'providerId', 
+          'area', 'pickUpDate', 'returnDate', 'days',
+          'pricePerDay', 'total', 'currency', 'status',
+          'createdAt', 'createdBy'
+        ]) &&
+        
+        // Dates must be strings (ISO format)
+        request.resource.data.pickUpDate is string &&
+        request.resource.data.returnDate is string &&
+        
+        // Days must be a positive number
+        request.resource.data.days is number &&
+        request.resource.data.days > 0 &&
+        request.resource.data.days <= 90 &&
+        
+        // Currency must be valid
+        request.resource.data.currency in ['EUR', 'IDR'] &&
+        
+        // Status must be PENDING for new bookings
+        request.resource.data.status == 'PENDING' &&
+        
+        // CreatedBy must be 'user'
+        request.resource.data.createdBy == 'user' &&
+        
+        // CreatedAt must be a number (timestamp)
+        request.resource.data.createdAt is number;
+      
+      // UPDATE RULES
+      allow update: if isAuthenticated() && (
+        
+        // USER CANCELLATION
+        // Users can cancel their own bookings if status is pending or accepted
+        (resource.data.userId == currentUserId() &&
+         resource.data.status in ['pending', 'accepted'] &&
+         request.resource.data.status == 'canceled' &&
+         // Can only update status and audit fields
+         request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+           'status', 'updatedAt', 'audit'
+         ]) &&
+         // Cannot modify money fields
+         request.resource.data.dailyPriceEUR == resource.data.dailyPriceEUR &&
+         request.resource.data.subtotalEUR == resource.data.subtotalEUR &&
+         request.resource.data.platformFeeEUR == resource.data.platformFeeEUR &&
+         request.resource.data.providerShareEUR == resource.data.providerShareEUR
+        ) ||
+        
+        // PROVIDER ACTIONS
+        // Providers can accept/reject pending bookings or complete accepted bookings
+        (resource.data.providerId == getProviderId() &&
+         (
+           // Accept or reject pending bookings
+           (resource.data.status == 'pending' &&
+            request.resource.data.status in ['accepted', 'rejected']) ||
+           // Complete accepted bookings
+           (resource.data.status == 'accepted' &&
+            request.resource.data.status == 'completed')
+         ) &&
+         // Can only update status and audit fields
+         request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+           'status', 'updatedAt', 'audit'
+         ]) &&
+         // Cannot modify money fields
+         request.resource.data.dailyPriceEUR == resource.data.dailyPriceEUR &&
+         request.resource.data.subtotalEUR == resource.data.subtotalEUR &&
+         request.resource.data.platformFeeEUR == resource.data.platformFeeEUR &&
+         request.resource.data.providerShareEUR == resource.data.providerShareEUR
+        ) ||
+        
+        // ADMIN OVERRIDE
+        // Admins can update any booking (but should still use server actions)
+        isAdmin()
+      );
+      
+      // DELETE RULES
+      // Only admins can delete bookings (not recommended; use status instead)
+      allow delete: if isAdmin();
+    }
+    
+    // ============================================================================
+    // USERS COLLECTION
+    // ============================================================================
+    
+    match /users/{userId} {
+      // Users can read their own profile
+      // Admins can read all profiles
+      allow read: if isAuthenticated() && (
+        userId == currentUserId() ||
+        isAdmin()
+      );
+      
+      // Users can create their own profile on first login
+      allow create: if isAuthenticated() &&
+                       userId == currentUserId() &&
+                       request.resource.data.email is string &&
+                       request.resource.data.displayName is string;
+      
+      // Users can update their own safe fields (displayName)
+      // Role changes and provider verification are admin-only
+      allow update: if isAuthenticated() && (
+        // Users updating their own safe fields
+        (userId == currentUserId() &&
+         request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+           'displayName', 'updatedAt'
+         ]) &&
+         // Cannot change role or verification status
+         request.resource.data.role == resource.data.role &&
+         request.resource.data.get('verified', false) == resource.data.get('verified', false)
+        ) ||
+        // Admins can update anything
+        isAdmin()
+      );
+      
+      // Only admins can delete users
+      allow delete: if isAdmin();
+      
+      // User's booking index subcollection
+      match /bookings/{bookingId} {
+        allow read: if isAuthenticated() && userId == currentUserId();
+        allow write: if isAuthenticated() && userId == currentUserId();
+      }
+    }
+    
+    // ============================================================================
+    // PROVIDERS COLLECTION (Optional for Phase 7)
+    // ============================================================================
+    
+    match /providers/{providerId} {
+      // Providers can read their own profile
+      // Admins can read all providers
+      allow read: if isAuthenticated() && (
+        resource.data.ownerUserId == currentUserId() ||
+        isAdmin()
+      );
+      
+      // Only admins can create provider profiles
+      allow create: if isAdmin();
+      
+      // Only admins can update provider profiles (verification, commission)
+      allow update: if isAdmin();
+      
+      // Only admins can delete provider profiles
+      allow delete: if isAdmin();
+      
+      // Provider's request index subcollection
+      match /requests/{bookingId} {
+        allow read: if isAuthenticated();
+        allow write: if isAuthenticated();
+      }
+    }
+    
+    // ============================================================================
+    // PROVIDER APPLICATIONS COLLECTION
+    // ============================================================================
+    
+    match /provider_applications/{applicationId} {
+      // Users can read their own applications
+      // Admins can read all applications
+      allow read: if isAuthenticated() && (
+        resource.data.applicantUserId == currentUserId() ||
+        isAdmin()
+      );
+      
+      // Authenticated users can submit applications
+      allow create: if isAuthenticated() &&
+        request.resource.data.applicantUserId == currentUserId() &&
+        request.resource.data.status == 'pending' &&
+        request.resource.data.acceptedTerms == true;
+      
+      // Only admins can update applications (for approval/rejection)
+      allow update: if isAdmin();
+      
+      // Only admins can delete applications
+      allow delete: if isAdmin();
+    }
+  }
+}

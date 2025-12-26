@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Brand colors */
+    --color-ocean: 14 165 233; /* #0EA5E9 */
+    --color-turquoise: 20 184 166; /* #14B8A6 */
+    --color-island: 34 197 94; /* #22C55E */
+    --color-accent: 249 115 22; /* #F97316 */
+    
+    /* Light mode neutrals */
+    --color-bg: 248 250 252; /* #F8FAFC */
+    --color-card: 255 255 255; /* #FFFFFF */
+    --color-surface: 241 245 249; /* #F1F5F9 */
+    --color-border: 226 232 240; /* #E2E8F0 */
+    --color-text: 15 23 42; /* #0F172A */
+    --color-muted: 100 116 139; /* #64748B */
+    --color-hover: 241 245 249; /* #F1F5F9 */
+  }
+  
+  .dark {
+    /* Dark mode neutrals */
+    --color-bg: 11 18 32; /* #0B1220 */
+    --color-card: 30 41 59; /* #1E293B */
+    --color-surface: 15 23 42; /* #0F172A */
+    --color-border: 51 65 85; /* #334155 */
+    --color-text: 248 250 252; /* #F8FAFC */
+    --color-muted: 148 163 184; /* #94A3B8 */
+    --color-hover: 51 65 85; /* #334155 */
+  }
+}
+
+@layer utilities {
+  .bg-gradient-nusa {
+    background: linear-gradient(135deg, rgb(var(--color-ocean)) 0%, rgb(var(--color-turquoise)) 50%, rgb(var(--color-island)) 100%);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-bg text-text antialiased;
+  }
+}

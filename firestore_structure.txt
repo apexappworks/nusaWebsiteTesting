@@ -1,0 +1,201 @@
+// ===============================
+// NUSA WEBSITE – FIRESTORE SCHEMA
+// ===============================
+
+Firestore (default)
+
+// ===============================
+// 1. USERS
+// ===============================
+users/{userId} {
+  uid: string
+  name: string
+  email: string
+  provider: "google" | "password"
+  photoURL?: string
+  role: "admin" | "user" | "provider"
+
+  providerId?: string
+  providerApprovedAt?: timestamp
+
+  suspended: boolean
+  suspendedAt?: timestamp
+  suspendedBy?: string
+  suspensionReason?: string
+
+  createdAt: timestamp
+  updatedAt: timestamp
+}
+
+users/{userId}/bookings/{bookingId} {
+  bookingId: string
+  bikeId: string
+  status: "PENDING" | "APPROVED" | "REJECTED"
+  total: number
+  createdAt: number // timestamp (ms)
+}
+
+// ===============================
+// 2. PROVIDERS
+// ===============================
+providers/{providerId} {
+  active: boolean
+  verified: boolean
+
+  businessName: string
+  bio: string
+  businessAddress: string
+  city: string
+
+  ownerUserId: string
+  phoneNumber: string
+
+  rating: number
+  reviewsCount: number
+  totalBookings: number
+
+  createdAt: timestamp
+}
+
+providers/{providerId}/requests/{requestId} {
+  bikeId: string
+  bookingId: string
+  userId: string
+
+  status: "PENDING" | "APPROVED" | "REJECTED"
+  total: number
+
+  createdAt: number // timestamp (ms)
+}
+
+// ===============================
+// 3. PROVIDER APPLICATIONS
+// ===============================
+provider_applications/{applicationId} {
+  acceptedTerms: boolean
+
+  applicantName: string
+  applicantEmail: string
+  applicantUserId: string
+
+  bio: string
+  businessName: string
+  businessAddress: string
+  city: string
+
+  phoneNumber: string
+  numberOfBikes: number
+  yearsOfExperience: number
+  taxId: string
+
+  status: "pending" | "approved" | "rejected"
+
+  submittedAt: timestamp
+  reviewedAt?: timestamp
+  reviewedBy?: string
+}
+
+// ===============================
+// 4. BOOKINGS (ROOT COLLECTION)
+// ===============================
+bookings/{bookingId} {
+  bookingId: string
+  bikeId: string
+  providerId: string
+  userId: string
+
+  area: string
+
+  pickupDate: string // ISO
+  returnDate: string // ISO
+  days: number
+
+  pricePerDay: number
+  currency: "EUR"
+  total: number
+
+  status: "PENDING" | "APPROVED" | "REJECTED"
+
+  rejected: boolean
+  rejectedBy?: "provider" | "admin"
+  rejectedAt?: timestamp
+  rejectionReason?: string
+
+  createdBy: "user"
+  createdAt: number // timestamp (ms)
+  updatedAt: timestamp
+}
+
+// ===============================
+// 5. REVIEWS
+// ===============================
+reviews/{reviewId} {
+  bikeId: string
+  bookingId: string
+  userId: string
+  userName: string
+
+  rating: number
+  review: string
+
+  createdAt: number // timestamp (ms)
+}
+
+// ===============================
+// 6. BIKES (FULL – NO FIELD MISSED)
+// ===============================
+bikes/{bikeId} {
+  title: string
+  description: string
+  type: "scooter" | "bike"
+  transmission: "automatic" | "manual"
+  engineCC: number
+
+  area: string
+  address: string
+
+  providerId: string
+
+  active: boolean
+  rejected: boolean
+
+  approvedAt?: timestamp
+  approvedBy?: string
+
+  rejectedAt?: timestamp
+  rejectedBy?: string
+  rejectionReason?: string
+
+  cancellationPolicy: "standard"
+
+  dailyPriceEUR: number
+  deliveryFeeEUR: number
+  depositEUR: number
+
+  freeDelivery: boolean
+  paidDelivery: boolean
+
+  helmetIncluded: boolean
+  phoneHolderAvailable: boolean
+  surfRackAvailable: boolean
+
+  rating: number
+  reviewsCount: number
+
+  features: string[] // ["abs_brakes", "bluetooth", "gps"]
+
+  pickupLocations: string[] // ["Kuta Lombok", "Ferry Port"]
+
+  images: string[] // Firebase Storage URLs
+
+  createdAt: timestamp
+  updatedAt: timestamp
+}
+
+bikes/{bikeId}/bookings/{bookingId} {
+  bookingId: string
+  userId: string
+  pickupDate: string
+  returnDate: string
+  status: "PENDING"
+}

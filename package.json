@@ -1,0 +1,47 @@
+{
+  "name": "nusa-ride",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run lint && npm run typecheck && npm run build",
+    "format": "prettier --write .",
+    "deploy": "powershell -ExecutionPolicy Bypass -File ./deploy-firebase.ps1",
+    "deploy:functions": "firebase deploy --only functions",
+    "deploy:hosting": "firebase deploy --only hosting"
+  },
+  "dependencies": {
+    "@stripe/stripe-js": "^8.4.0",
+    "clsx": "^2.1.0",
+    "firebase": "^12.5.0",
+    "firebase-admin": "^13.6.0",
+    "framer-motion": "^11.0.0",
+    "lucide-react": "^0.363.0",
+    "next": "^14.2.0",
+    "next-intl": "^3.11.0",
+    "next-themes": "^0.4.6",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "recharts": "^3.5.1",
+    "stripe": "^19.3.0"
+  },
+  "devDependencies": {
+    "@netlify/plugin-nextjs": "^5.15.3",
+    "@types/d3-array": "^3.2.2",
+    "@types/node": "^20.11.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.0",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^14.2.0",
+    "eslint-config-prettier": "^9.1.0",
+    "postcss": "^8.4.0",
+    "prettier": "^3.2.0",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.4.0"
+  }
+}

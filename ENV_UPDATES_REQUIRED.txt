@@ -1,0 +1,102 @@
+================================================================================
+PRODUCTION CONFIGURATION - UPDATE YOUR .env.local FILE
+================================================================================
+
+INSTRUCTIONS:
+1. Open your .env.local file in the editor
+2. Find and UPDATE these 4 lines with the values below
+3. Save the file
+4. Follow the testing instructions at the bottom
+
+================================================================================
+LINES TO UPDATE IN .env.local:
+================================================================================
+
+# 1. Change PayPal mode from sandbox to live
+NEXT_PUBLIC_PAYPAL_MODE=live
+
+# 2. Replace with your Live Client ID
+PAYPAL_CLIENT_ID=Afs03R-aP9tPCaCkNKdgVV4Es6gzv0J9bMxoG3i29eGOmS0HTOAXTuv9XWWgZqlMPskVpEzRyQ_G2wJu
+
+# 3. Replace with your Live Secret
+PAYPAL_CLIENT_SECRET=EDcS2ezY5tbk8AERmq5N7okjDLs1Ku6JPVBJVNvoApfgvSLpPKhl-3Mb8GLiMha3RDBaqkWuFzClvk1w
+
+# 4. Add or update your production domain
+NEXT_PUBLIC_BASE_URL=https://nusawebsite-54dd0.firebaseapp.com
+
+================================================================================
+KEEP ALL OTHER VARIABLES THE SAME
+================================================================================
+
+Do NOT change:
+- Firebase configuration (NEXT_PUBLIC_FIREBASE_*)
+- Any other API keys or settings
+- Just update the 4 PayPal/domain lines above
+
+================================================================================
+AFTER UPDATING .env.local:
+================================================================================
+
+STEP 1: TEST LOCALLY (IMPORTANT!)
+----------------------------------
+Run these commands:
+
+    npm run build
+    npm run start
+
+Then visit: http://localhost:3000
+
+Check:
+  - No "SANDBOX MODE" badges visible
+  - PayPal checkout opens real PayPal (not sandbox)
+  
+⚠️  WARNING: Making a booking will charge REAL MONEY
+    Test with a small amount (€10-20) if you want to verify payment works
+
+STEP 2: DEPLOY TO FIREBASE
+---------------------------
+Once local testing looks good:
+
+    npm run build
+    firebase deploy
+
+Or if using Vercel/Netlify, deploy through their CLI/dashboard.
+
+STEP 3: VERIFY PRODUCTION
+--------------------------
+After deployment, visit: https://nusawebsite-54dd0.firebaseapp.com
+
+Check:
+  - HTTPS is working (SSL certificate valid)
+  - No sandbox mode indicators visible
+  - Make a test booking with small amount
+  - Verify payment processes correctly
+
+================================================================================
+FIREBASE-SPECIFIC NOTES
+================================================================================
+
+Since you're using Firebase Hosting (firebaseapp.com), you're likely already
+set up with Firebase. Your existing Firebase configuration in .env.local 
+should continue to work.
+
+If you need to set environment variables in Firebase Functions:
+  firebase functions:config:set paypal.mode="live"
+  firebase functions:config:set paypal.client_id="Afs03R..."
+  firebase functions:config:set paypal.client_secret="EDcS2..."
+  
+Then redeploy:
+  firebase deploy --only functions
+
+================================================================================
+SUMMARY
+================================================================================
+
+✅ PayPal Live Credentials: Ready
+✅ Production Domain: https://nusawebsite-54dd0.firebaseapp.com
+✅ Code: Already updated for production
+✅ Documentation: Complete
+
+JUST UPDATE THE 4 LINES ABOVE IN .env.local AND YOU'RE READY TO GO LIVE!
+
+================================================================================

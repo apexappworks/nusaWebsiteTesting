@@ -1,0 +1,171 @@
+NUSA WEBSITE - COMPLETE FOLDER & FILE STRUCTURE
+================================================
+
+nusawebsite/
+├── app/
+│   ├── (dash)/                    # Dashboard layout group
+│   ├── (site)/                    # Site layout group
+│   ├── [locale]/                  # Internationalized routes (en, es)
+│   │   ├── (site)/
+│   │   │   ├── about/
+│   │   │   ├── bike/
+│   │   │   ├── cancellation-policy/
+│   │   │   ├── contact/
+│   │   │   ├── explore/
+│   │   │   ├── faq/
+│   │   │   ├── legal/
+│   │   │   ├── supplier-agreement/
+│   │   │   └── terms-and-conditions/
+│   │   ├── account/
+│   │   ├── become-provider/
+│   │   ├── bookings/
+│   │   ├── dashboard/
+│   │   ├── login/
+│   │   ├── login-passwordless/
+│   │   ├── provider/
+│   │   │   ├── bikes/
+│   │   │   ├── bookings/
+│   │   │   ├── dashboard/
+│   │   │   └── earnings/
+│   │   ├── register/
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── actions/
+│   │   └── admin.ts
+│   ├── admin/
+│   │   ├── analytics/
+│   │   ├── bookings/
+│   │   ├── content/
+│   │   ├── dashboard/
+│   │   ├── disputes/
+│   │   ├── logs/
+│   │   ├── motorcycles/
+│   │   ├── payments/
+│   │   ├── provider-applications/
+│   │   ├── providers/
+│   │   ├── settings/
+│   │   ├── test-routes/
+│   │   ├── users/
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── api/
+│   │   ├── firebase-health/
+│   │   ├── health/
+│   │   ├── og/
+│   │   └── selftest/
+│   ├── auth/
+│   │   └── verify-email/
+│   ├── manifest.webmanifest/
+│   ├── offline/
+│   ├── robots.txt/
+│   ├── setup-admin/
+│   ├── sitemap.xml/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── not-found.tsx
+│
+├── components/
+│   ├── admin/
+│   │   └── ConfirmDialog.tsx
+│   ├── dashboard/
+│   ├── provider/
+│   ├── ui/
+│   └── [40+ component files]
+│
+├── config/
+│   └── config.js
+│
+├── data/
+│   ├── bikes.json
+│   ├── bookings.json
+│   ├── providers.json
+│   ├── rtdb-seed.json
+│   ├── testimonials.json
+│   └── users.json
+│
+├── hooks/
+│   ├── useBike.ts
+│   ├── useBikesList.ts
+│   ├── useCancelBooking.ts
+│   ├── useDraftBooking.ts
+│   └── useUserBookings.ts
+│
+├── lib/
+│   ├── config/
+│   ├── firebase/
+│   │   ├── bikes.ts
+│   │   └── client.ts
+│   ├── firestore/
+│   │   └── bookings.ts
+│   ├── hooks/
+│   │   ├── useAdminData.ts
+│   │   ├── useBikes.ts
+│   │   ├── useBookings.ts
+│   │   ├── useProviderBikes.ts
+│   │   ├── useProviderBookings.ts
+│   │   ├── useProviders.ts
+│   │   └── useUsers.ts
+│   ├── i18n/
+│   │   ├── messages.en.json
+│   │   ├── messages.es.json
+│   │   └── routing.ts
+│   ├── rtdb/
+│   │   ├── bookings.ts
+│   │   └── index.ts
+│   ├── seo/
+│   │   └── jsonld.ts
+│   ├── theme/
+│   │   └── ThemeProvider.tsx
+│   ├── types/
+│   │   └── booking.ts
+│   ├── analytics.ts
+│   ├── booking.ts
+│   ├── compare.tsx
+│   ├── config.ts
+│   ├── copy.ts
+│   └── types.ts
+│
+├── public/
+│   ├── assets/
+│   │   ├── bikes/
+│   │   │   ├── bike-1.jpg to bike-12.jpg
+│   │   │   └── bike-1.svg to bike-12.svg
+│   │   ├── darkmodelogo.jpg
+│   │   ├── lightmodelogo.jpg
+│   │   ├── logo.svg
+│   │   └── nusaweb new logo.png
+│   ├── icons/
+│   │   ├── icon-192.png
+│   │   ├── icon-192.svg
+│   │   ├── icon-512.png
+│   │   └── icon-512.svg
+│   ├── favicon.ico
+│   └── manifest.webmanifest
+│
+├── scripts/
+│   ├── generate-icons.js
+│   ├── generate-placeholders.js
+│   └── generate-pwa-icons.js
+│
+├── .env.local
+├── .env.local.example
+├── .eslintrc.cjs
+├── .firebaserc
+├── .gitignore
+├── .prettierrc
+├── database.rules.json
+├── firebase.json
+├── firestore.rules
+├── i18n.ts
+├── middleware.ts
+├── next-env.d.ts
+├── next.config.mjs
+├── package.json
+├── package-lock.json
+├── postcss.config.mjs
+├── tailwind.config.ts
+└── tsconfig.json
+
+================================================
+TOTAL: ~200+ files (excluding node_modules)
+================================================

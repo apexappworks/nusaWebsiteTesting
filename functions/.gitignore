@@ -1,0 +1,13 @@
+# Dependencies
+# node_modules/
+
+# Next.js build output (copied during deploy)
+.next/
+public/
+
+# Local env files
+.env
+.env.local
+
+# Firebase
+.firebase/

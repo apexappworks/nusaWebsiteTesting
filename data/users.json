@@ -1,0 +1,23 @@
+[
+  {
+    "id": "u_demo",
+    "name": "Ava Miles",
+    "email": "ava@example.com",
+    "role": "user",
+    "joinedDate": "2024-08-15"
+  },
+  {
+    "id": "u_juan",
+    "name": "Juan Pérez",
+    "email": "juan@example.com",
+    "role": "user",
+    "joinedDate": "2024-09-22"
+  },
+  {
+    "id": "u_sarah",
+    "name": "Sarah Chen",
+    "email": "sarah@example.com",
+    "role": "user",
+    "joinedDate": "2024-10-05"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "name": "Nusa Ride - Motorcycle Rental Marketplace",
+  "short_name": "Nusa Ride",
+  "description": "Discover the freedom of exploring Lombok on two wheels",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0EA5E9",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["travel", "transportation"],
+  "lang": "en-US",
+  "dir": "ltr"
+}

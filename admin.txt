@@ -1,0 +1,201 @@
+The Admin Panel is the central control system that manages users, providers, bookings, payments, safety, content, and platform operations.
+
+Below are all responsibilities grouped clearly:
+
+🟦 1. User Management
+
+The admin can:
+
+View all users (tourists)
+
+Search/filter/sort users
+
+View user details (name, email, booking history)
+
+Suspend/ban users (fraud, abuse, policy violations)
+
+Manually verify suspicious accounts
+
+Reset or update user information (when requested)
+
+View guest bookings and merge accounts if needed
+
+🟦 2. Provider Management
+
+The admin can:
+
+View all providers (rental businesses)
+
+Approve/reject provider onboarding
+
+Verify business licenses, documents, and identity
+
+Suspend/ban providers violating rules
+
+Edit provider details (name, location, contact)
+
+View provider earnings, connected Stripe account status
+
+Force-disconnect a Stripe account (if needed)
+
+🟦 3. Motorcycle (Listings) Management
+
+The admin can:
+
+View all bikes across all providers
+
+Approve/reject new listings
+
+Edit listing details (price, specs, availability)
+
+Add/remove bikes on behalf of providers
+
+Temporarily disable a bike (maintenance, issues)
+
+Review images, specs, and add-ons
+
+Monitor high-demand and low-demand listings
+
+🟦 4. Booking Management
+
+The admin can:
+
+View all bookings (active, upcoming, cancelled)
+
+Search, filter by date, provider, or user
+
+Modify booking dates before payment
+
+Cancel bookings due to emergency cases
+
+Override disputes between user & provider
+
+Issue refunds (full or partial) based on policy
+
+Detect double bookings or availability issues
+
+Release contact information manually in special cases
+
+🟦 5. Payments & Commission Dashboard
+
+Admin can:
+
+View all payments (successful, failed, refunded)
+
+View Stripe logs & payout history
+
+View platform revenue (15% commission)
+
+View provider payout summaries (85%)
+
+Initiate manual payouts in rare cases
+
+Track failed payouts and resolve Stripe errors
+
+Export transaction data (CSV / Excel)
+
+🟦 6. Analytics & Reports
+
+Admin can see platform-wide statistics:
+
+Total bookings per month
+
+Revenue per month
+
+Top-performing providers
+
+Cancellations & refund rate
+
+Popular bike types & locations
+
+User growth analytics
+
+Conversion funnel (search → list → checkout → payment)
+
+Heatmap of high-demand areas (optional)
+
+🟦 7. Content & CMS Controls
+
+Admin manages platform content:
+
+Update landing page text, banners, and images
+
+Manage multilingual content (EN/ES)
+
+Manage FAQs
+
+Manage Terms & Conditions + Privacy Policy
+
+Manage support email templates
+
+Manage homepage promotional banners
+
+🟦 8. System Settings & Configuration
+
+Admin can configure:
+
+Commission rate (default 15%)
+
+Supported currencies (USD, IDR, EUR)
+
+Supported languages
+
+Delivery & pickup fee settings (defaults)
+
+Maximum booking length (default 30 days)
+
+Add-on price defaults (helmet, insurance, etc.)
+
+Maintenance mode (disable new bookings)
+
+Global notification settings (email/SMS)
+
+🟦 9. Dispute Resolution & Safety
+
+Admin handles platform safety:
+
+Manage disputes between tourists and providers
+
+Review accident reports
+
+Process insurance claims (manual review)
+
+Temporarily disable risky providers
+
+Flag suspicious user behavior
+
+Maintain violation logs
+
+Handle complaints and support tickets
+
+🟦 10. Logs, Audits & Security
+
+Admin has access to:
+
+Login audit logs
+
+Booking history logs
+
+Payment adjustment logs
+
+Manual changes to listings
+
+Provider onboarding history
+
+Error logs for debugging
+
+Stripe webhook failure logs
+
+🟦 11. Admin Roles & Permissions
+
+Different admin roles will be defined:
+
+Super Admin (full access)
+
+Finance Admin (payments, refunds, payouts)
+
+Support Admin (users, providers, disputes)
+
+Content Admin (CMS & translations)
+
+Analytics Admin (reports only)

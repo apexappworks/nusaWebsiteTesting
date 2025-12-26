@@ -1,0 +1,278 @@
+[
+  {
+    "id": "bike-001",
+    "providerId": "provider-01",
+    "title": "Honda Vario 125 - Automatic Scooter",
+    "type": "scooter",
+    "dailyPriceEUR": 12,
+    "images": ["/assets/bikes/bike-1.svg"],
+    "location": {
+      "lat": -8.8932,
+      "lng": 116.2824,
+      "address": "Jl. Raya Kuta, Kuta",
+      "area": "Kuta"
+    },
+    "rating": 4.8,
+    "reviewsCount": 127,
+    "specs": {
+      "engineCC": 125,
+      "transmission": "automatic",
+      "depositEUR": 50,
+      "helmetIncluded": true
+    },
+    "features": ["Fuel efficient", "Perfect for beginners", "Storage under seat"]
+  },
+  {
+    "id": "bike-002",
+    "providerId": "provider-02",
+    "title": "Yamaha NMAX 155 - Premium Scooter",
+    "type": "scooter",
+    "dailyPriceEUR": 18,
+    "images": ["/assets/bikes/bike-2.svg"],
+    "location": {
+      "lat": -8.4953,
+      "lng": 116.0439,
+      "address": "Jl. Raya Senggigi, Senggigi",
+      "area": "Senggigi"
+    },
+    "rating": 4.9,
+    "reviewsCount": 203,
+    "specs": {
+      "engineCC": 155,
+      "transmission": "automatic",
+      "depositEUR": 75,
+      "helmetIncluded": true
+    },
+    "features": ["ABS brakes", "Digital dashboard", "Large storage", "USB charging"]
+  },
+  {
+    "id": "bike-003",
+    "providerId": "provider-01",
+    "title": "Honda Beat Street - City Moped",
+    "type": "moped",
+    "dailyPriceEUR": 10,
+    "images": ["/assets/bikes/bike-3.svg"],
+    "location": {
+      "lat": -8.5833,
+      "lng": 116.1167,
+      "address": "Jl. Pejanggik, Mataram",
+      "area": "Mataram"
+    },
+    "rating": 4.6,
+    "reviewsCount": 89,
+    "specs": {
+      "engineCC": 110,
+      "transmission": "automatic",
+      "depositEUR": 40,
+      "helmetIncluded": true
+    },
+    "features": ["Lightweight", "Easy to park", "Great fuel economy"]
+  },
+  {
+    "id": "bike-004",
+    "providerId": "provider-03",
+    "title": "Kawasaki Ninja 250 - Sports Bike",
+    "type": "sports",
+    "dailyPriceEUR": 35,
+    "images": ["/assets/bikes/bike-4.svg"],
+    "location": {
+      "lat": -8.8932,
+      "lng": 116.2824,
+      "address": "Jl. Raya Kuta, Kuta",
+      "area": "Kuta"
+    },
+    "rating": 4.7,
+    "reviewsCount": 64,
+    "specs": {
+      "engineCC": 250,
+      "transmission": "manual",
+      "depositEUR": 150,
+      "helmetIncluded": true
+    },
+    "features": ["Sporty design", "Powerful engine", "Comfortable for long rides"]
+  },
+  {
+    "id": "bike-005",
+    "providerId": "provider-02",
+    "title": "Honda PCX 160 - Modern Scooter",
+    "type": "scooter",
+    "dailyPriceEUR": 20,
+    "images": ["/assets/bikes/bike-5.svg"],
+    "location": {
+      "lat": -8.4953,
+      "lng": 116.0439,
+      "address": "Jl. Raya Senggigi, Senggigi",
+      "area": "Senggigi"
+    },
+    "rating": 4.9,
+    "reviewsCount": 156,
+    "specs": {
+      "engineCC": 160,
+      "transmission": "automatic",
+      "depositEUR": 80,
+      "helmetIncluded": true
+    },
+    "features": ["Keyless ignition", "Smart key system", "LED lights", "Spacious storage"]
+  },
+  {
+    "id": "bike-006",
+    "providerId": "provider-04",
+    "title": "Yamaha MT-25 - Naked Sports",
+    "type": "sports",
+    "dailyPriceEUR": 32,
+    "images": ["/assets/bikes/bike-6.svg"],
+    "location": {
+      "lat": -8.5833,
+      "lng": 116.1167,
+      "address": "Jl. Pejanggik, Mataram",
+      "area": "Mataram"
+    },
+    "rating": 4.8,
+    "reviewsCount": 91,
+    "specs": {
+      "engineCC": 250,
+      "transmission": "manual",
+      "depositEUR": 140,
+      "helmetIncluded": true
+    },
+    "features": ["Aggressive styling", "Upright riding position", "Great handling"]
+  },
+  {
+    "id": "bike-007",
+    "providerId": "provider-01",
+    "title": "Honda Scoopy - Retro Scooter",
+    "type": "scooter",
+    "dailyPriceEUR": 13,
+    "images": ["/assets/bikes/bike-7.svg"],
+    "location": {
+      "lat": -8.8932,
+      "lng": 116.2824,
+      "address": "Jl. Raya Kuta, Kuta",
+      "area": "Kuta"
+    },
+    "rating": 4.7,
+    "reviewsCount": 112,
+    "specs": {
+      "engineCC": 110,
+      "transmission": "automatic",
+      "depositEUR": 45,
+      "helmetIncluded": true
+    },
+    "features": ["Stylish retro design", "Comfortable seat", "Easy handling"]
+  },
+  {
+    "id": "bike-008",
+    "providerId": "provider-05",
+    "title": "Royal Enfield Himalayan - Adventure Touring",
+    "type": "touring",
+    "dailyPriceEUR": 28,
+    "images": ["/assets/bikes/bike-8.svg"],
+    "location": {
+      "lat": -8.4953,
+      "lng": 116.0439,
+      "address": "Jl. Raya Senggigi, Senggigi",
+      "area": "Senggigi"
+    },
+    "rating": 4.6,
+    "reviewsCount": 47,
+    "specs": {
+      "engineCC": 411,
+      "transmission": "manual",
+      "depositEUR": 120,
+      "helmetIncluded": true
+    },
+    "features": ["Off-road capable", "Long-range fuel tank", "Luggage racks", "Adventure ready"]
+  },
+  {
+    "id": "bike-009",
+    "providerId": "provider-03",
+    "title": "Honda CB150R - Street Fighter",
+    "type": "standard",
+    "dailyPriceEUR": 22,
+    "images": ["/assets/bikes/bike-9.svg"],
+    "location": {
+      "lat": -8.5833,
+      "lng": 116.1167,
+      "address": "Jl. Pejanggik, Mataram",
+      "area": "Mataram"
+    },
+    "rating": 4.7,
+    "reviewsCount": 78,
+    "specs": {
+      "engineCC": 150,
+      "transmission": "manual",
+      "depositEUR": 70,
+      "helmetIncluded": true
+    },
+    "features": ["Sporty naked design", "Responsive engine", "LED headlights"]
+  },
+  {
+    "id": "bike-010",
+    "providerId": "provider-04",
+    "title": "Vespa Primavera 150 - Classic Scooter",
+    "type": "scooter",
+    "dailyPriceEUR": 25,
+    "images": ["/assets/bikes/bike-10.svg"],
+    "location": {
+      "lat": -8.8932,
+      "lng": 116.2824,
+      "address": "Jl. Raya Kuta, Kuta",
+      "area": "Kuta"
+    },
+    "rating": 4.8,
+    "reviewsCount": 134,
+    "specs": {
+      "engineCC": 150,
+      "transmission": "automatic",
+      "depositEUR": 100,
+      "helmetIncluded": true
+    },
+    "features": ["Iconic Italian design", "Premium build quality", "Smooth ride"]
+  },
+  {
+    "id": "bike-011",
+    "providerId": "provider-05",
+    "title": "Suzuki GSX-R150 - Sport Racing",
+    "type": "sports",
+    "dailyPriceEUR": 30,
+    "images": ["/assets/bikes/bike-11.svg"],
+    "location": {
+      "lat": -8.4953,
+      "lng": 116.0439,
+      "address": "Jl. Raya Senggigi, Senggigi",
+      "area": "Senggigi"
+    },
+    "rating": 4.7,
+    "reviewsCount": 56,
+    "specs": {
+      "engineCC": 150,
+      "transmission": "manual",
+      "depositEUR": 110,
+      "helmetIncluded": true
+    },
+    "features": ["Racing inspired", "Aerodynamic fairing", "Track-ready performance"]
+  },
+  {
+    "id": "bike-012",
+    "providerId": "provider-02",
+    "title": "Yamaha Aerox 155 - Sport Scooter",
+    "type": "scooter",
+    "dailyPriceEUR": 19,
+    "images": ["/assets/bikes/bike-12.svg"],
+    "location": {
+      "lat": -8.5833,
+      "lng": 116.1167,
+      "address": "Jl. Pejanggik, Mataram",
+      "area": "Mataram"
+    },
+    "rating": 4.8,
+    "reviewsCount": 143,
+    "specs": {
+      "engineCC": 155,
+      "transmission": "automatic",
+      "depositEUR": 75,
+      "helmetIncluded": true
+    },
+    "features": ["Sporty scooter", "Variable valve actuation", "Smart key", "USB port"]
+  }
+]
